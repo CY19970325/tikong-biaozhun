@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-CN"><head>
-<script id="help-doc-export-data">window.__HELP_DOC_EXPORT__={"tk-req-doc-controller":"【列表】\n1、电梯控制器列表增加设备序列号\n2、关键词搜索支持模糊搜索设备名称、编号、设备序列号\n3、更多操作增加更换设备硬件\n参考门禁控制器-更换设备硬件，去掉设备IP，序列号取所有已接入系统同类型的设备，支持模糊搜索\n不可选择已新增的设备\n4、增加信息维护\n增加批量读取设备信息（6503308）、批量同步设备时钟（6503309）、批量重新下载权限（6503310）\n5、批量读取设备信息\n可勾选多个设备，批量读取设备信息，参考门禁控制器-批量读取设备信息，去掉设备IP和MAC\n6、批量同步设备时钟\n可勾选多个设备，批量同步设备时钟，参考门禁控制器-批量同步设备时钟，去掉设备IP\n7、批量重新下载权限\n可勾选多个设备，批量重新下载梯控权限，参考门禁控制器-批量重新下载权限，去掉设备IP\n\n【新增/编辑设备信息】\n1、电梯控制器设备信息页面布局及参数调整（设备板号改为设备MAC）\n分为基本信息、电梯参数和高级设置\n2、电梯控制器新增时可选择控制层数及方式、绑定电梯及端口号绑定楼层、开门方向\n3、新增保存时端口号未绑定电梯楼层，二次弹窗提示 未绑定电梯楼层，确认新增？\n4、编辑时「电梯参数」页整块只读；改电梯参数请用「修改电梯参数」。\n5. 高级设置支持凭据默认（二维码、卡片），未勾选「人脸」凭据时，不展示「生物识别设备」。\n6.新增设备，勾选了联动，且端口绑定楼层，则下发设备参数，显示设备下发结果\n\n【修改电梯参数】\n1、可修改控制层数及方式、绑定电梯及端口号绑定楼层、开门方向\n2、电梯后增加「联动梯组公共楼层配置」，默认勾选。勾选则电梯控制器绑定电梯后，对应梯组公共楼层设置，则给该电梯控制器也下发公共楼层参数，保存成功后显示设备下发结果（端口未绑定楼层则不下发）\n\n【修改设备参数】\n1. 先读取后设置；读失败或未读取时不可设置。\n2. 每次进入弹窗需重新读取。\n3. 无需读取也可显示：端口号、期望公共楼层、绑定楼层、楼层号。\n4. 读取公共楼层、设置公共楼层需读取成功后才可用（设置公共楼层的选项默认取读取公共楼层）。\n5. 取消勾选「联动梯组公共楼层配置」时，公共楼层页签不展示「期望公共楼层」。\n6.设置完楼层后点击设置参数，弹窗展示下发结果\n","tk-req-doc-terminal":"【列表】\n1、呼梯终端\n增加修改设备参数（6503406）\n增加更多操作，更多操作 编辑、删除、更换设备硬件（6503405）\n增加信息维护，信息维护增加批量读取设备信息（6503407）、批量设置设备密码（6503408）、批量重新下载权限（6503409）\n2、更换设备硬件\n参考门禁-生物识别设备-更换设备硬件，给呼梯终端更换硬件，序列号取所有已接入系统同类型的设备，支持模糊搜索，不可选择已新增的设备\n3、批量读取设备信息\n可勾选多个设备，批量读取设备信息，参考生物识别设备-批量读取设备信息\n4、批量设置设备密码\n可勾选多个设备，批量设置设备密码，参考生物识别设备-批量设置设备密码\n5、批量重新下载权限\n可勾选多个设备，批量重新下载权限，参考生物识别设备-批量重新下载权限\n\n【新增/编辑呼梯终端】\n1、新增、编辑呼梯终端页面参数及排版调整，去掉识别参数，增加高级设置\n\n【修改设备参数】\n1、修改设备参数\n先读取设备参数再设置设备参数\n参数分两个页签，设备通用参数和楼层参数\n2、楼层参数\n读取设备的设备位置，先读后设","tk-req-doc-group":"【电梯组】\n1、电梯组新增楼层、电梯组删除楼层、电梯组编辑楼层（楼层名称、开门方向、公共楼层）、电梯组设置乘梯控制时会给相关设备下发参数，显示对应设备的下发结果，可勾选多台设备点击下发触发参数的重新下发","tk-req-doc-elevator":"【电梯】\n1、列表去掉控制字段\n2、删除楼层\n删除绑定电梯控制器的电梯楼层会给设备下发参数\n返回下发结果，可勾选设备重新下发","tk-req-doc-syslog":"【日志管理 / 系统审计日志】\n1. 入口：顶部「系统管理」→ 侧栏「日志管理」。\n2. 支持按日志时间、操作结果、业务应用、模块、功能点、操作类型、操作员、操作描述筛选。\n3. 业务应用=梯控业务、模块=电梯与楼层管理 时，记录以下功能点日志：\n   - 增加｜电梯组停靠楼层增加：【梯组名称】新增【楼层名称】，【设备名称】下发成功/失败\n   - 删除｜电梯组停靠楼层删除：【梯组名称】删除【楼层名称、楼层名称】，【设备名称】下发成功/失败\n   - 增加｜电梯组停靠楼层批量增加：【梯组名称】批量新增【楼层名称、楼层名称】，【设备名称】下发成功/失败\n   - 修改｜电梯组停靠楼层编辑：编辑【梯组名称】【楼层名称】，【设备名称】下发成功/失败\n   - 删除｜电梯楼层删除：删除【电梯名称】的【楼层名称、楼层名称】，【设备名称】下发成功/失败\n4. 操作描述只展示【】内实际名称/结果文案（如梯组名、楼层名、设备名）。\n5. 按设备拆分日志：一次下发涉及多个设备时，每个设备各记一条；操作结果按该设备成功/失败记，不合并为「部分失败」。"};</script>
+<script id="help-doc-export-data">window.__HELP_DOC_EXPORT__={"tk-req-doc-controller":"【列表】\n1、电梯控制器列表增加设备序列号\n2、关键词搜索支持模糊搜索设备名称、编号、设备序列号\n3、更多操作增加更换设备硬件\n参考门禁控制器-更换设备硬件，去掉设备IP，序列号取所有已接入系统同类型的设备，支持模糊搜索\n不可选择已新增的设备\n4、增加信息维护\n增加批量读取设备信息（6503308）、批量同步设备时钟（6503309）、批量重新下载权限（6503310）\n5、批量读取设备信息\n可勾选多个设备，批量读取设备信息，参考门禁控制器-批量读取设备信息，去掉设备IP和MAC\n6、批量同步设备时钟\n可勾选多个设备，批量同步设备时钟，参考门禁控制器-批量同步设备时钟，去掉设备IP\n7、批量重新下载权限\n可勾选多个设备，批量重新下载梯控权限，参考门禁控制器-批量重新下载权限，去掉设备IP\n\n【新增/编辑设备信息】\n1、电梯控制器设备信息页面布局及参数调整（设备板号改为设备MAC）\n分为基本信息、电梯参数和高级设置\n2、电梯控制器新增时可选择控制层数及方式、绑定电梯及端口号绑定楼层、开门方向\n3、新增保存时端口号未绑定电梯楼层，二次弹窗提示 未绑定电梯楼层，确认新增？\n4、编辑时「电梯参数」页整块只读；改电梯参数请用「修改电梯参数」。\n5. 高级设置支持凭据默认（二维码、卡片），未勾选「人脸」凭据时，不展示「生物识别设备」。\n6.新增设备，勾选了联动，且端口绑定楼层，则下发设备参数，显示设备下发结果\n\n【修改电梯参数】\n1、可修改控制层数及方式、绑定电梯及端口号绑定楼层、开门方向\n2、电梯后增加「联动梯组公共楼层配置」，默认勾选。勾选则电梯控制器绑定电梯后，对应梯组公共楼层设置，则给该电梯控制器也下发公共楼层参数，保存成功后显示设备下发结果（端口未绑定楼层则不下发）\n\n【修改设备参数】\n1. 先读取后设置；读失败或未读取时不可设置。\n2. 每次进入弹窗需重新读取。\n3. 无需读取也可显示：端口号、上次下发、绑定楼层、楼层号。\n4. 读取公共楼层、设置公共楼层需读取成功后才可用（设置公共楼层的选项默认取上次下发）。\n5.设置完楼层后点击设置参数，弹窗展示下发结果\n","tk-req-doc-terminal":"【列表】\n1、呼梯终端\n增加修改设备参数（6503406）\n增加更多操作，更多操作 编辑、删除、更换设备硬件（6503405）\n增加信息维护，信息维护增加批量读取设备信息（6503407）、批量设置设备密码（6503408）、批量重新下载权限（6503409）\n2、更换设备硬件\n参考门禁-生物识别设备-更换设备硬件，给呼梯终端更换硬件，序列号取所有已接入系统同类型的设备，支持模糊搜索，不可选择已新增的设备\n3、批量读取设备信息\n可勾选多个设备，批量读取设备信息，参考生物识别设备-批量读取设备信息\n4、批量设置设备密码\n可勾选多个设备，批量设置设备密码，参考生物识别设备-批量设置设备密码\n5、批量重新下载权限\n可勾选多个设备，批量重新下载权限，参考生物识别设备-批量重新下载权限\n\n【新增/编辑呼梯终端】\n1、新增、编辑呼梯终端页面参数及排版调整，去掉识别参数，增加高级设置\n\n【修改设备参数】\n1、修改设备参数\n先读取设备参数再设置设备参数\n参数分两个页签，设备通用参数和楼层参数\n2、楼层参数\n读取设备的设备位置，先读后设","tk-req-doc-group":"【电梯组】\n1、电梯组新增楼层、电梯组删除楼层、电梯组编辑楼层（楼层名称、开门方向、公共楼层）、电梯组设置乘梯控制时会给相关设备下发参数，显示对应设备的下发结果，可勾选多台设备点击下发触发参数的重新下发","tk-req-doc-elevator":"【电梯】\n1、列表去掉控制字段\n2、删除楼层\n删除绑定电梯控制器的电梯楼层会给设备下发参数\n返回下发结果，可勾选设备重新下发","tk-req-doc-syslog":"【日志管理 / 系统审计日志】\n1. 入口：顶部「系统管理」→ 侧栏「日志管理」。\n2. 支持按日志时间、操作结果、业务应用、模块、功能点、操作类型、操作员、操作描述筛选。\n3. 业务应用=梯控业务、模块=电梯与楼层管理 时，记录以下功能点日志：\n   - 增加｜电梯组停靠楼层增加：【梯组名称】新增【楼层名称】，【设备名称】下发成功/失败\n   - 删除｜电梯组停靠楼层删除：【梯组名称】删除【楼层名称、楼层名称】，【设备名称】下发成功/失败\n   - 增加｜电梯组停靠楼层批量增加：【梯组名称】批量新增【楼层名称、楼层名称】，【设备名称】下发成功/失败\n   - 修改｜电梯组停靠楼层编辑：编辑【梯组名称】【楼层名称】，【设备名称】下发成功/失败\n   - 删除｜电梯楼层删除：删除【电梯名称】的【楼层名称、楼层名称】，【设备名称】下发成功/失败\n4. 操作描述只展示【】内实际名称/结果文案（如梯组名、楼层名、设备名）。\n5. 按设备拆分日志：一次下发涉及多个设备时，每个设备各记一条；操作结果按该设备成功/失败记，不合并为「部分失败」。"};</script>
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -373,6 +373,9 @@
       text-align: left; font-size: 13px; color: var(--text-regular); white-space: nowrap;
     }
     .data-table th { background: #f5f7fa; font-weight: 600; position: sticky; top: 0; z-index: 1; }
+    .data-table th.group-head { text-align: center; border-bottom: 1px solid var(--border-light); }
+    #ctlDeviceMask .map-table .data-table thead tr:first-child th { top: 0; z-index: 3; }
+    #ctlDeviceMask .map-table .data-table thead tr:nth-child(2) th { top: 37px; z-index: 2; }
     .data-table tbody tr:hover td { background: #f5f7fa; }
     .data-table tbody tr.selected td { background: #ecf5ff; }
     .data-table tbody tr.empty-row:hover td { background: #fff; }
@@ -1397,19 +1400,22 @@
         <div class="tab-pane" data-pane="public">
           <div class="form-row" style="margin-bottom:10px">
             <div class="form-value" style="line-height:20px;color:#909399;font-size:13px;padding-left:0" id="ctlPublicFloorTip">
-              读取公共楼层为设备当前值，期望公共楼层为上次下发值，设置公共楼层为本次要下发的值
+              「是/否」表示该端口是否公共楼层：设备当前为设备上的值，上次下发为系统记录值，本次下发为本次要下发的值
             </div>
           </div>
           <div class="map-table" style="max-height:360px">
             <table class="data-table">
               <thead id="ctlPublicFloorHead">
                 <tr>
-                  <th style="width:70px">端口号</th>
-                  <th>绑定楼层</th>
-                  <th style="width:80px">楼层号</th>
-                  <th>读取公共楼层</th>
-                  <th>期望公共楼层</th>
-                  <th>设置公共楼层</th>
+                  <th rowspan="2" style="width:70px">端口号</th>
+                  <th rowspan="2">绑定楼层</th>
+                  <th rowspan="2" style="width:80px">楼层号</th>
+                  <th colspan="3" class="group-head">公共楼层</th>
+                </tr>
+                <tr>
+                  <th>设备当前</th>
+                  <th>上次下发</th>
+                  <th>本次下发</th>
                 </tr>
               </thead>
               <tbody id="ctlPublicFloorBody"></tbody>
@@ -3231,10 +3237,8 @@
       if (!ctlDeviceRow?.publicPortParams || !ctlDeviceReadOk) return false;
       const wiegand = document.querySelector('input[name="ctlWiegand"]:checked')?.value || "";
       const wiegandDirty = wiegand && wiegand !== (ctlDeviceRow.wiegandType || "");
-      const linkPublic = ctlLinkGroupPublic(ctlDeviceRow);
       const publicDirty = ctlBoundPublicPorts(ctlDeviceRow).some((item) => {
-        const baseline = linkPublic ? (item.expectPublic || "否") : (item.readPublic || "否");
-        return (item.setPublic || "否") !== baseline;
+        return (item.setPublic || "否") !== (item.expectPublic || "否");
       });
       return wiegandDirty || publicDirty;
     }
@@ -3251,18 +3255,18 @@
     }
     function renderCtlPublicFloors(row) {
       const ports = ctlBoundPublicPorts(row);
-      const showExpect = ctlLinkGroupPublic(row);
-      const colCount = showExpect ? 6 : 5;
-      document.getElementById("ctlPublicFloorTip").textContent = showExpect
-        ? "读取公共楼层为设备当前值，期望公共楼层为上次下发值，设置公共楼层为本次要下发的值"
-        : "读取公共楼层为设备当前值，设置公共楼层为本次要下发的值";
+      document.getElementById("ctlPublicFloorTip").textContent =
+        "「是/否」表示该端口是否公共楼层：设备当前为设备上的值，上次下发为系统记录值，本次下发为本次要下发的值";
       document.getElementById("ctlPublicFloorHead").innerHTML = `<tr>
-        <th style="width:70px">端口号</th>
-        <th>绑定楼层</th>
-        <th style="width:80px">楼层号</th>
-        <th>读取公共楼层</th>
-        ${showExpect ? "<th>期望公共楼层</th>" : ""}
-        <th>设置公共楼层</th>
+        <th rowspan="2" style="width:70px">端口号</th>
+        <th rowspan="2">绑定楼层</th>
+        <th rowspan="2" style="width:80px">楼层号</th>
+        <th colspan="3" class="group-head">公共楼层</th>
+      </tr>
+      <tr>
+        <th>设备当前</th>
+        <th>上次下发</th>
+        <th>本次下发</th>
       </tr>`;
       document.getElementById("ctlPublicFloorBody").innerHTML = ports.length ? ports.map((item) => `
         <tr>
@@ -3270,14 +3274,14 @@
           <td>${esc(item.boundFloor || "")}</td>
           <td>${esc(item.floorNo || "")}</td>
           <td>${esc(ctlDeviceReadOk ? (item.readPublic || "-") : "-")}</td>
-          ${showExpect ? `<td>${esc(item.expectPublic || "否")}</td>` : ""}
+          <td>${esc(item.expectPublic || "否")}</td>
           <td>
             ${ctlDeviceReadOk ? `<select class="full-select" data-set-public="${item.port}" style="width:90px">
               <option value="是"${item.setPublic === "是" ? " selected" : ""}>是</option>
               <option value="否"${item.setPublic !== "是" ? " selected" : ""}>否</option>
             </select>` : `<span class="map-text">-</span>`}
           </td>
-        </tr>`).join("") : `<tr class="empty-row"><td colspan="${colCount}"><div class="empty-block">${EMPTY_SVG}<div>暂无绑定楼层端口</div></div></td></tr>`;
+        </tr>`).join("") : `<tr class="empty-row"><td colspan="6"><div class="empty-block">${EMPTY_SVG}<div>暂无绑定楼层端口</div></div></td></tr>`;
       updateCtlDeviceSetBtn();
     }
     function openCtlDeviceDialog(row) {
@@ -3331,13 +3335,10 @@
       }
       if (!ctlDeviceRow.wiegandType) ctlDeviceRow.wiegandType = "仅卡号";
       const ports = ensureCtlPublicPorts(ctlDeviceRow);
-      const linkPublic = ctlLinkGroupPublic(ctlDeviceRow);
       ports.forEach((item, index) => {
         item.readPublic = item.floorNo ? (index === 0 || item.floorNo === "1" || item.floorNo === "B1" ? "是" : "否") : "否";
         if (!item.expectPublic) item.expectPublic = item.readPublic;
-        item.setPublic = linkPublic
-          ? (item.expectPublic || item.readPublic || "否")
-          : (item.readPublic || "否");
+        item.setPublic = item.expectPublic || item.readPublic || "否";
       });
       ctlDeviceReadOk = true;
       setCtlDeviceControlsEnabled(true);
@@ -3352,15 +3353,12 @@
       if (document.getElementById("ctlDeviceSet").disabled) return;
       if (!collectCtlDeviceParams()) return;
       if (ctlDeviceRow.online !== "在线") { toast("设备离线，设置失败"); return; }
-      const linkPublic = ctlLinkGroupPublic(ctlDeviceRow);
       ctlDeviceRow.publicPortParams.forEach((item) => {
         item.setPublic = item.setPublic || "否";
-        if (linkPublic) item.expectPublic = item.setPublic;
-        else item.readPublic = item.setPublic;
+        item.expectPublic = item.setPublic;
       });
       renderCtlPublicFloors(ctlDeviceRow);
-      document.getElementById("ctlDeviceMask").classList.remove("show");
-      toast("设置参数成功");
+      toast("下发成功");
     });
     let ctlLiftRow = null;
     let ctlLiftMaps = [];
@@ -4615,9 +4613,9 @@
         "【修改设备参数】",
         "1. 先读取后设置；读失败或未读取时不可设置。",
         "2. 每次进入弹窗需重新读取。",
-        "3. 无需读取也可显示：端口号、期望公共楼层、绑定楼层、楼层号。",
-        "4. 读取公共楼层、设置公共楼层需读取成功后才可用。",
-        "5. 取消勾选「联动梯组公共楼层配置」时，公共楼层页签不展示「期望公共楼层」。"
+        "3. 无需读取也可显示：端口号、绑定楼层、楼层号、公共楼层-上次下发。",
+        "4. 公共楼层表头为合并列「公共楼层」，子列为设备当前 / 上次下发 / 本次下发；「是/否」表示是否公共楼层。",
+        "5. 设备当前、本次下发需读取成功后才可用；无论是否勾选「联动梯组公共楼层配置」，都展示「上次下发」。"
       ].join("\n"),
       terminal: [
         "【呼梯终端】",
