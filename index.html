@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-CN"><head>
-<script id="help-doc-export-data">window.__HELP_DOC_EXPORT__={"tk-req-doc-controller":"【列表】\n1、电梯控制器列表增加设备序列号\n2、关键词搜索支持模糊搜索设备名称、编号、设备序列号\n3、更多操作增加更换设备硬件\n参考门禁控制器-更换设备硬件，去掉设备IP，序列号取所有已接入系统同类型的设备，支持模糊搜索\n不可选择已新增的设备\n4、增加信息维护\n增加批量读取设备信息（6503308）、批量同步设备时钟（6503309）、批量重新下载权限（6503310）\n5、批量读取设备信息\n可勾选多个设备，批量读取设备信息，参考门禁控制器-批量读取设备信息，去掉设备IP和MAC\n6、批量同步设备时钟\n可勾选多个设备，批量同步设备时钟，参考门禁控制器-批量同步设备时钟，去掉设备IP\n7、批量重新下载权限\n可勾选多个设备，批量重新下载梯控权限，参考门禁控制器-批量重新下载权限，去掉设备IP\n\n【新增/编辑设备信息】\n1、电梯控制器设备信息页面布局及参数调整（设备板号改为设备MAC）\n分为基本信息、电梯参数和高级设置\n2、电梯控制器新增时可选择控制层数及方式、绑定电梯及端口号绑定楼层、开门方向\n3、新增保存时端口号未绑定电梯楼层，二次弹窗提示 未绑定电梯楼层，确认新增？\n4、编辑时「电梯参数」页整块只读；改电梯参数请用「修改电梯参数」。\n5. 高级设置支持凭据默认（二维码、卡片），未勾选「人脸」凭据时，不展示「生物识别设备」。\n6.新增设备，勾选了联动，且端口绑定楼层，则下发设备参数，显示设备下发结果\n\n【修改电梯参数】\n1、可修改控制层数及方式、绑定电梯及端口号绑定楼层、开门方向\n2、电梯后增加「联动梯组公共楼层配置」，默认勾选。勾选则电梯控制器绑定电梯后，对应梯组公共楼层设置，则给该电梯控制器也下发公共楼层参数，保存成功后显示设备下发结果（端口未绑定楼层则不下发）\n\n【修改设备参数】\n1. 先读取后设置；读失败或未读取时不可设置。\n2. 每次进入弹窗需重新读取。\n3. 无需读取也可显示：端口号、上次下发、绑定楼层、楼层号。\n4. 读取公共楼层、设置公共楼层需读取成功后才可用（设置公共楼层的选项默认取上次下发）。\n5.设置完楼层后点击设置参数，弹窗展示下发结果\n","tk-req-doc-terminal":"【列表】\n1、呼梯终端\n增加修改设备参数（6503406）\n增加更多操作，更多操作 编辑、删除、更换设备硬件（6503405）\n增加信息维护，信息维护增加批量读取设备信息（6503407）、批量设置设备密码（6503408）、批量重新下载权限（6503409）\n2、更换设备硬件\n参考门禁-生物识别设备-更换设备硬件，给呼梯终端更换硬件，序列号取所有已接入系统同类型的设备，支持模糊搜索，不可选择已新增的设备\n3、批量读取设备信息\n可勾选多个设备，批量读取设备信息，参考生物识别设备-批量读取设备信息\n4、批量设置设备密码\n可勾选多个设备，批量设置设备密码，参考生物识别设备-批量设置设备密码\n5、批量重新下载权限\n可勾选多个设备，批量重新下载权限，参考生物识别设备-批量重新下载权限\n\n【新增/编辑呼梯终端】\n1、新增、编辑呼梯终端页面参数及排版调整，去掉识别参数，增加高级设置\n\n【修改设备参数】\n1、修改设备参数\n先读取设备参数再设置设备参数\n参数分两个页签，设备通用参数和楼层参数\n2、楼层参数\n读取设备的设备位置，先读后设","tk-req-doc-group":"【电梯组】\n1、电梯组新增楼层、电梯组删除楼层、电梯组编辑楼层（楼层名称、开门方向、公共楼层）、电梯组设置乘梯控制时会给相关设备下发参数，显示对应设备的下发结果，可勾选多台设备点击下发触发参数的重新下发","tk-req-doc-elevator":"【电梯】\n1、列表去掉控制字段\n2、删除楼层\n删除绑定电梯控制器的电梯楼层会给设备下发参数\n返回下发结果，可勾选设备重新下发","tk-req-doc-syslog":"【日志管理 / 系统审计日志】\n1. 入口：顶部「系统管理」→ 侧栏「日志管理」。\n2. 支持按日志时间、操作结果、业务应用、模块、功能点、操作类型、操作员、操作描述筛选。\n3. 业务应用=梯控业务、模块=电梯与楼层管理 时，记录以下功能点日志：\n   - 增加｜电梯组停靠楼层增加：【梯组名称】新增【楼层名称】，【设备名称】下发成功/失败\n   - 删除｜电梯组停靠楼层删除：【梯组名称】删除【楼层名称、楼层名称】，【设备名称】下发成功/失败\n   - 增加｜电梯组停靠楼层批量增加：【梯组名称】批量新增【楼层名称、楼层名称】，【设备名称】下发成功/失败\n   - 修改｜电梯组停靠楼层编辑：编辑【梯组名称】【楼层名称】，【设备名称】下发成功/失败\n   - 删除｜电梯楼层删除：删除【电梯名称】的【楼层名称、楼层名称】，【设备名称】下发成功/失败\n4. 操作描述只展示【】内实际名称/结果文案（如梯组名、楼层名、设备名）。\n5. 按设备拆分日志：一次下发涉及多个设备时，每个设备各记一条；操作结果按该设备成功/失败记，不合并为「部分失败」。"};</script>
+<script id="help-doc-export-data">window.__HELP_DOC_EXPORT__={"tk-req-doc-controller":"【列表】\n1、电梯控制器列表增加设备序列号\n2、关键词搜索支持模糊搜索设备名称、编号、设备序列号\n3、更多操作增加更换设备硬件\n参考门禁控制器-更换设备硬件，去掉设备IP，序列号取所有已接入系统同类型的设备，支持模糊搜索\n不可选择已新增的设备\n4、增加信息维护\n增加批量读取设备信息（6503308）、批量同步设备时钟（6503309）、批量重新下载权限（6503310）\n5、批量读取设备信息\n可勾选多个设备，批量读取设备信息，参考门禁控制器-批量读取设备信息，去掉设备IP和MAC\n6、批量同步设备时钟\n可勾选多个设备，批量同步设备时钟，参考门禁控制器-批量同步设备时钟，去掉设备IP\n7、批量重新下载权限\n可勾选多个设备，批量重新下载梯控权限，参考门禁控制器-批量重新下载权限，去掉设备IP\n\n【新增/编辑设备信息】\n1、电梯控制器设备信息页面布局及参数调整（设备板号改为设备MAC）\n分为基本信息、电梯参数和高级设置\n2、电梯控制器新增时可选择控制层数及方式、绑定电梯及端口号绑定楼层、开门方向\n3、新增保存时端口号未绑定电梯楼层，二次弹窗提示 未绑定电梯楼层，确认新增？\n4、编辑时「电梯参数」页整块只读；改电梯参数请用「修改电梯参数」。\n5. 高级设置支持凭据默认（二维码、卡片），未勾选「人脸」凭据时，不展示「生物识别设备」。\n6.新增设备，勾选了联动，且端口绑定楼层，则下发设备参数，显示设备下发结果\n\n【修改电梯参数】\n1、可修改控制层数及方式、绑定电梯及端口号绑定楼层、开门方向\n2、电梯后增加「联动梯组公共楼层配置」，默认勾选。勾选则电梯控制器绑定电梯后，对应梯组公共楼层设置，则给该电梯控制器也下发公共楼层参数，保存成功后显示设备下发结果（端口未绑定楼层则不下发）\n\n【修改设备参数】\n1. 先读取后设置；读失败或未读取时不可设置。\n2. 每次进入弹窗需重新读取。\n3. 无需读取也可显示：端口号、上次下发、绑定楼层、楼层号。\n4. 读取公共楼层、设置公共楼层需读取成功后才可用（设置公共楼层的选项默认取上次下发）。\n5.设置完楼层后点击设置参数，弹窗展示下发结果\n","tk-req-doc-terminal":"【列表】\n1、呼梯终端\n增加修改设备参数（6503406）\n增加更多操作，更多操作 编辑、删除、设备程序升级（6503410）更换设备硬件（6503405）\n增加信息维护，信息维护增加批量读取设备信息（6503407）、批量设置设备密码（6503408）、批量重新下载权限（6503409）\n2、更换设备硬件\n参考门禁-生物识别设备-更换设备硬件，给呼梯终端更换硬件，序列号取所有已接入系统同类型的设备，支持模糊搜索，不可选择已新增的设备\n3、批量读取设备信息\n可勾选多个设备，批量读取设备信息，参考生物识别设备-批量读取设备信息\n4、批量设置设备密码\n可勾选多个设备，批量设置设备密码，参考生物识别设备-批量设置设备密码\n5、批量重新下载权限\n可勾选多个设备，批量重新下载权限，参考生物识别设备-批量重新下载权限\n\n【新增/编辑呼梯终端】\n1、新增、编辑呼梯终端页面参数及排版调整，去掉识别参数，增加高级设置\n\n【修改设备参数】\n1、修改设备参数\n先读取设备参数再设置设备参数\n参数分两个页签，设备通用参数和楼层参数\n2、楼层参数\n读取设备的设备位置，先读后设","tk-req-doc-group":"【电梯组】\n1、电梯组新增楼层、电梯组删除楼层、电梯组编辑楼层（楼层名称、开门方向、公共楼层）、电梯组设置乘梯控制时会给相关设备下发参数，显示对应设备的下发结果，可勾选多台设备点击下发触发参数的重新下发","tk-req-doc-elevator":"【电梯】\n1、列表去掉控制字段\n2、删除楼层\n删除绑定电梯控制器的电梯楼层会给设备下发参数\n返回下发结果，可勾选设备重新下发","tk-req-doc-syslog":"【日志管理 / 系统审计日志】\n1. 入口：顶部「系统管理」→ 侧栏「日志管理」。\n2. 支持按日志时间、操作结果、业务应用、模块、功能点、操作类型、操作员、操作描述筛选。\n3. 业务应用=梯控业务、模块=电梯与楼层管理 时，记录以下功能点日志：\n   - 增加｜电梯组停靠楼层增加：【梯组名称】新增【楼层名称】，【设备名称】下发成功/失败\n   - 删除｜电梯组停靠楼层删除：【梯组名称】删除【楼层名称、楼层名称】，【设备名称】下发成功/失败\n   - 增加｜电梯组停靠楼层批量增加：【梯组名称】批量新增【楼层名称、楼层名称】，【设备名称】下发成功/失败\n   - 修改｜电梯组停靠楼层编辑：编辑【梯组名称】【楼层名称】，【设备名称】下发成功/失败\n   - 删除｜电梯楼层删除：删除【电梯名称】的【楼层名称、楼层名称】，【设备名称】下发成功/失败\n4. 操作描述只展示【】内实际名称/结果文案（如梯组名、楼层名、设备名）。\n5. 按设备拆分日志：一次下发涉及多个设备时，每个设备各记一条；操作结果按该设备成功/失败记，不合并为「部分失败」。"};</script>
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -290,6 +290,61 @@
     .time-range { display: inline-flex; align-items: center; gap: 6px; }
     .time-range .el-input-inner { width: 168px; padding-right: 8px; }
     .time-range .range-sep { color: var(--text-secondary); }
+    .picker-field {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+    }
+    .picker-field .el-input-inner {
+      width: 160px;
+      padding-right: 32px;
+      cursor: pointer;
+      background: #fff;
+    }
+    .picker-field .picker-icon {
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 14px;
+      height: 14px;
+      color: #c0c4cc;
+      pointer-events: none;
+    }
+    .expand-btn {
+      width: 18px;
+      height: 18px;
+      border: 1px solid var(--border);
+      border-radius: 2px;
+      background: #fff;
+      color: var(--text-regular);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      line-height: 1;
+      padding: 0;
+    }
+    .expand-btn:hover { color: var(--primary); border-color: #c6e2ff; }
+    .pd-detail-row td {
+      background: #fafbfc;
+      padding: 8px 12px 12px 42px !important;
+      white-space: normal;
+      border-bottom: 1px solid var(--border-light);
+    }
+    .pd-detail-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 6px 24px;
+      font-size: 13px;
+      color: var(--text-regular);
+      line-height: 1.6;
+    }
+    .pd-detail-grid .k { color: #909399; margin-right: 6px; }
+    .pd-status-ok { color: #67c23a; }
+    .pd-status-fail { color: #f56c6c; }
+    .pd-status-wait { color: #e6a23c; }
     .el-input-inner.log-desc { width: 260px; }
     .result-ok-text { color: #67c23a; }
     .result-fail-text { color: #f56c6c; }
@@ -553,8 +608,29 @@
       padding-left: 8px; border-left: 3px solid var(--primary);
     }
     .unit-text { margin-left: 8px; color: #909399; white-space: nowrap; }
-    .loc-line { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
-    .loc-line .full-select { width: 160px; }
+    .upgrade-version-line { display: flex; align-items: center; gap: 8px; width: 100%; max-width: 360px; }
+    .upgrade-version-line .full-select { flex: 1; width: auto; max-width: none; }
+    .icon-plus-btn {
+      width: 28px; height: 28px; flex-shrink: 0;
+      display: inline-flex; align-items: center; justify-content: center;
+      border: none; background: none; color: var(--primary); cursor: pointer; padding: 0; border-radius: 50%;
+    }
+    .icon-plus-btn:hover { background: #ecf5ff; }
+    .icon-plus-btn svg { width: 20px; height: 20px; }
+    .link-btn {
+      border: none;
+      background: none;
+      color: var(--primary);
+      cursor: pointer;
+      font-size: 13px;
+      padding: 0 4px;
+      white-space: nowrap;
+    }
+    .link-btn:hover { color: var(--primary-hover); text-decoration: underline; }
+    .pkg-file-line { display: flex; align-items: center; gap: 8px; width: 100%; }
+    .pkg-file-line .el-input-inner { flex: 1; width: auto; background: #f5f7fa; }
+    .loc-line { display: flex; align-items: center; gap: 8px; width: 100%; }
+    .loc-line .full-select { flex: 1; width: 0; min-width: 0; }
     .map-table { border: 1px solid var(--border-light); margin-top: 8px; max-height: 280px; overflow: auto; }
     .map-table .data-table { min-width: 100%; }
     .map-table .full-select { width: 100%; height: 28px; }
@@ -805,7 +881,8 @@
             <button class="btn" id="ctlReset" type="button">重置</button>
           </div>
           <div class="toolbar">
-            <button class="btn btn-primary" id="ctlPickAdd" type="button">选择设备新增</button>
+            <button class="btn btn-primary" id="ctlAdd" type="button">新增</button>
+            <button class="btn" id="ctlPickAdd" type="button">选择设备新增</button>
             <button class="btn" id="ctlEditDevice" type="button">修改设备参数</button>
             <button class="btn" id="ctlEditLift" type="button">修改电梯参数</button>
             <div class="more-wrap" id="ctlMore">
@@ -875,13 +952,14 @@
           </div>
           <div class="toolbar">
             <button class="btn btn-primary" id="termAdd" type="button">新增</button>
-            <button class="btn btn-primary" id="termPickAdd" type="button">选择设备新增</button>
+            <button class="btn" id="termPickAdd" type="button">选择设备新增</button>
             <button class="btn" id="termEditDevice" type="button">修改设备参数</button>
             <div class="more-wrap" id="termMore">
               <button class="btn more-btn" type="button">更多操作 <span class="caret"></span></button>
               <div class="more-menu">
                 <div class="more-item" data-action="edit">编辑</div>
                 <div class="more-item" data-action="delete">删除</div>
+                <div class="more-item" data-action="upgrade">设备程序升级</div>
                 <div class="more-item" data-action="replace">更换设备硬件</div>
               </div>
             </div>
@@ -1017,7 +1095,6 @@
                 <button class="btn" id="efAdd" type="button">新增</button>
                 <button class="btn" id="efEdit" type="button">编辑</button>
                 <button class="btn" id="efDelete" type="button">删除</button>
-                <button class="btn" id="efTasks" type="button">最近下发任务</button>
               </div>
               <div class="table-wrap">
                 <table class="data-table">
@@ -1101,6 +1178,92 @@
             </table>
           </div>
           <div class="pager" id="logPager"></div>
+        </div>
+      </section>
+
+      <section class="page-wrap" data-page="perm-download">
+        <div class="page-card">
+          <div class="page-title">梯控权限下载查询</div>
+          <div class="filter-bar gray stack" id="pdFilter">
+            <div class="filter-row">
+              <span class="filter-label">开始时间</span>
+              <input class="el-input-inner" type="datetime-local" id="pdStart" step="1" style="width:180px">
+              <span class="filter-label">结束时间</span>
+              <input class="el-input-inner" type="datetime-local" id="pdEnd" step="1" style="width:180px">
+              <span class="filter-label">权限状态</span>
+              <div class="check-group">
+                <label class="check-item"><input type="radio" name="pdPermStatus" value="" checked=""> 未知</label>
+                <label class="check-item"><input type="radio" name="pdPermStatus" value="有权限"> 有权限</label>
+                <label class="check-item"><input type="radio" name="pdPermStatus" value="无权限"> 无权限</label>
+              </div>
+              <select class="full-select" id="pdDownloadStatus" style="width:160px">
+                <option value="">请选择下载状态</option>
+                <option value="成功">成功</option>
+                <option value="失败">失败</option>
+                <option value="下载中">下载中</option>
+                <option value="未下载">未下载</option>
+              </select>
+              <select class="full-select" id="pdDept" style="width:140px">
+                <option value="">请选择部门</option>
+                <option value="行政部">行政部</option>
+                <option value="工程部">工程部</option>
+                <option value="访客">访客</option>
+              </select>
+              <input class="el-input-inner" id="pdPerson" placeholder="请输入人员编号/姓名" style="width:180px">
+            </div>
+            <div class="filter-row">
+              <span class="filter-label">失效时间</span>
+              <div class="time-range">
+                <input class="el-input-inner" type="datetime-local" id="pdExpireStart" step="1">
+                <span class="range-sep">至</span>
+                <input class="el-input-inner" type="datetime-local" id="pdExpireEnd" step="1">
+              </div>
+              <span class="filter-label">楼点</span>
+              <div class="picker-field">
+                <input class="el-input-inner" id="pdPoint" placeholder="请选择楼点" readonly="">
+                <svg class="picker-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"></path></svg>
+              </div>
+              <span class="filter-label">楼层</span>
+              <div class="picker-field">
+                <input class="el-input-inner" id="pdFloor" placeholder="请选择楼层" readonly="">
+                <svg class="picker-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"></path></svg>
+              </div>
+              <select class="full-select" id="pdPersonType" style="width:160px">
+                <option value="">请选择人员类型</option>
+                <option value="内部人员">内部人员</option>
+                <option value="访客">访客</option>
+                <option value="外部人员">外部人员</option>
+              </select>
+              <button class="btn btn-primary" id="pdSearch" type="button">查询</button>
+              <button class="btn" id="pdReset" type="button">重置</button>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table wide" id="pdTable">
+              <thead>
+                <tr>
+                  <th style="width:40px"></th>
+                  <th style="min-width:70px">类型</th>
+                  <th style="min-width:110px">名称</th>
+                  <th style="min-width:90px">所属电梯</th>
+                  <th style="min-width:110px">所属时段组</th>
+                  <th style="min-width:90px">人员姓名</th>
+                  <th style="min-width:140px">人员编号</th>
+                  <th style="min-width:100px">部门名称</th>
+                  <th style="min-width:90px">人员类型</th>
+                  <th style="min-width:140px">设备名称</th>
+                  <th style="min-width:90px">下载状态</th>
+                  <th style="min-width:160px">下载完成时间</th>
+                  <th style="min-width:100px">成功数/总数</th>
+                  <th style="min-width:90px">楼层数量</th>
+                  <th style="min-width:160px">权限开始时间</th>
+                  <th style="min-width:160px">权限失效时间</th>
+                </tr>
+              </thead>
+              <tbody id="pdBody"></tbody>
+            </table>
+          </div>
+          <div class="pager" id="pdPager"></div>
         </div>
       </section>
 
@@ -1589,58 +1752,129 @@
                     <span class="unit-text">毫秒</span>
                   </div>
                 </div>
-                <div class="form-row"><label class="form-label" style="width:120px">控制成功</label><div class="form-value"><input class="el-input-inner" id="termDevOk"></div></div>
-                <div class="form-row"><label class="form-label" style="width:120px">控制失败</label><div class="form-value"><input class="el-input-inner" id="termDevFail"></div></div>
+                <div class="form-row"><label class="form-label" style="width:120px">验权成功</label><div class="form-value"><input class="el-input-inner" id="termDevOk"></div></div>
+                <div class="form-row"><label class="form-label" style="width:120px">验权失败</label><div class="form-value"><input class="el-input-inner" id="termDevFail"></div></div>
                 <div class="form-row"><label class="form-label" style="width:120px">呼梯到达</label><div class="form-value"><input class="el-input-inner" id="termDevArrive"></div></div>
               </div>
             </div>
           </div>
           <div class="param-section">
             <div class="param-section-title">功能参数</div>
-            <div class="form-row">
-              <label class="form-label" style="width:110px">自动重启</label>
-              <div class="form-value" style="max-width:220px">
-                <select class="full-select" id="termDevRestart">
-                  <option value="不重启">不重启</option>
-                  <option value="每天">每天</option>
-                  <option value="每周">每周</option>
-                </select>
+            <div class="form-grid-2">
+              <div>
+                <div class="form-row">
+                  <label class="form-label" style="width:120px">自动重启</label>
+                  <div class="form-value" style="display:flex;align-items:center;gap:8px">
+                    <select class="full-select" id="termDevRestart" style="flex:1;width:0;min-width:0">
+                      <option value="不重启">不重启</option>
+                      <option value="每天">每天</option>
+                      <option value="每周">每周</option>
+                    </select>
+                    <span class="filter-label" style="flex-shrink:0">时间</span>
+                    <select class="full-select" id="termDevRestartTime" style="flex:1.2;width:0;min-width:0">
+                      <option value="">选择重启时间</option>
+                      <option value="00:00">00:00</option>
+                      <option value="02:00">02:00</option>
+                      <option value="03:00">03:00</option>
+                      <option value="04:00">04:00</option>
+                    </select>
+                  </div>
+                </div>
               </div>
-            </div>
-            <div class="form-row">
-              <label class="form-label" style="width:110px">时间</label>
-              <div class="form-value" style="max-width:220px">
-                <select class="full-select" id="termDevRestartTime">
-                  <option value="">选择重启时间</option>
-                  <option value="00:00">00:00</option>
-                  <option value="02:00">02:00</option>
-                  <option value="03:00">03:00</option>
-                  <option value="04:00">04:00</option>
-                </select>
-              </div>
+              <div></div>
             </div>
           </div>
         </div>
         <div class="tab-pane" data-pane="floor">
-          <div class="form-row" style="align-items:center">
-            <label class="form-label" style="width:90px">设备位置</label>
-            <div class="form-value">
-              <div class="loc-line">
-                <select class="full-select" id="termDevGroup"></select>
-                <select class="full-select" id="termDevFloor"><option value="">选择楼层</option></select>
-                <select class="full-select" id="termDevDoor">
-                  <option value="">开门方向</option>
-                  <option value="前门">前门</option>
-                  <option value="后门">后门</option>
-                  <option value="前后门">前后门</option>
-                </select>
+          <div class="form-grid-2">
+            <div>
+              <div class="form-row" style="align-items:center">
+                <label class="form-label" style="width:120px">设备位置</label>
+                <div class="form-value">
+                  <div class="loc-line">
+                    <select class="full-select" id="termDevGroup"></select>
+                    <select class="full-select" id="termDevFloor"><option value="">选择楼层</option></select>
+                    <select class="full-select" id="termDevDoor">
+                      <option value="">开门方向</option>
+                      <option value="前门">前门</option>
+                      <option value="后门">后门</option>
+                      <option value="前后门">前后门</option>
+                    </select>
+                  </div>
+                </div>
               </div>
             </div>
+            <div></div>
           </div>
         </div>
       </div>
       <div class="modal-footer">
         <button class="btn" type="button" data-close="termDeviceMask">关闭</button>
+      </div>
+    </div>
+  </div>
+  <div class="modal-mask" id="termUpgradeMask">
+    <div class="modal" style="width:520px">
+      <div class="modal-header"><span>设备程序升级</span><span class="modal-close" data-close="termUpgradeMask">×</span></div>
+      <div class="modal-body">
+        <div class="form-row">
+          <label class="form-label required" style="width:96px">程序版本</label>
+          <div class="form-value">
+            <div class="upgrade-version-line">
+              <select class="full-select" id="termUpgradeVersion"></select>
+              <button class="icon-plus-btn" id="termUpgradeUploadBtn" type="button" title="上传程序包">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zm0 4a1 1 0 011 1v4h4a1 1 0 110 2h-4v4a1 1 0 11-2 0v-4H7a1 1 0 110-2h4V7a1 1 0 011-1z"></path></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn" type="button" data-close="termUpgradeMask">取消</button>
+        <button class="btn btn-primary" id="termUpgradeStart" type="button">保存</button>
+      </div>
+    </div>
+  </div>
+  <div class="modal-mask" id="termPkgUploadMask">
+    <div class="modal" style="width:560px">
+      <div class="modal-header"><span>设备应用程序包上传</span><span class="modal-close" data-close="termPkgUploadMask">×</span></div>
+      <div class="modal-body">
+        <div class="form-row">
+          <label class="form-label required" style="width:96px">程序文件</label>
+          <div class="form-value">
+            <div class="pkg-file-line">
+              <input class="el-input-inner" id="termPkgFileName" readonly="" placeholder="请选择程序文件">
+              <button class="link-btn" id="termPkgBrowse" type="button">浏览</button>
+              <input type="file" id="termPkgFile" hidden="" accept=".bin,.img,.zip,.apk,.pkg">
+            </div>
+          </div>
+        </div>
+        <div class="form-row">
+          <label class="form-label required" style="width:96px">程序名称</label>
+          <div class="form-value"><input class="el-input-inner" id="termPkgName"></div>
+        </div>
+        <div class="form-row">
+          <label class="form-label required" style="width:96px">程序版本</label>
+          <div class="form-value"><input class="el-input-inner" id="termPkgVersion" placeholder="例如：1.1.1.1"></div>
+        </div>
+        <div class="form-row">
+          <label class="form-label" style="width:96px">程序适用</label>
+          <div class="form-value">
+            <select class="full-select" id="termPkgApply" style="width:100%;max-width:360px">
+              <option value="">请选择</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row" style="align-items:flex-start">
+          <label class="form-label" style="width:96px;padding-top:6px">程序说明</label>
+          <div class="form-value">
+            <textarea class="form-textarea" id="termPkgRemark" style="min-height:88px"></textarea>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn" type="button" data-close="termPkgUploadMask">取消</button>
+        <button class="btn btn-primary" id="termPkgSave" type="button">保存</button>
       </div>
     </div>
   </div>
@@ -1754,7 +1988,7 @@
       "sys-data": "数据选项管理",
       syslog: "日志管理"
     };
-    const REAL_PAGES = new Set(["controller", "terminal", "group", "elevator", "syslog"]);
+    const REAL_PAGES = new Set(["controller", "terminal", "group", "elevator", "syslog", "perm-download"]);
     const SYSTEM_PAGES = new Set(["sys-home", "sys-user", "sys-role", "sys-api", "sys-data", "syslog"]);
     const VIEW_DEFAULT = { lift: "controller", system: "syslog" };
     const CALL_GROUPS = ["达实大厦低区", "达实大厦高区", "金蝶大厦低区", "金蝶大厦高区"];
@@ -2739,7 +2973,7 @@
     });
     document.addEventListener("keydown", (e) => {
       if (e.key !== "Escape") return;
-      ["formMask", "pickerMask", "confirmMask", "taskMask", "opsMask", "dispatchMask", "hwMask", "pwdMask", "termHwMask", "ctlAddMask", "ctlLiftMask", "ctlDeviceMask", "termAddMask", "termDeviceMask"].forEach((id) => document.getElementById(id).classList.remove("show"));
+      ["formMask", "pickerMask", "confirmMask", "taskMask", "opsMask", "dispatchMask", "hwMask", "pwdMask", "termHwMask", "ctlAddMask", "ctlLiftMask", "ctlDeviceMask", "termAddMask", "termDeviceMask", "termUpgradeMask", "termPkgUploadMask"].forEach((id) => document.getElementById(id).classList.remove("show"));
       document.getElementById("hwSearch").classList.remove("open");
     });
     document.getElementById("formOk").addEventListener("click", () => {
@@ -3014,7 +3248,7 @@
       if (item?.com) document.getElementById("ctlAddIp").value = item.com.includes("/") ? item.com : `${item.com}/1001`;
     }
     function openCtlAddDialog(picked) {
-      const item = picked || controllerPool[0] || null;
+      const item = picked || null;
       ctlAddEditId = "";
       ctlAddPoolId = "";
       fillCtlAddForm({
@@ -3022,7 +3256,7 @@
         code: item?.code || "",
         type: item?.type || "电梯串口控制器(COM485/16Port)",
         status: "使用",
-        com: item?.com ? (item.com.includes("/") ? item.com : `${item.com}/1001`) : "172.168.120.166/1001",
+        com: item?.com ? (item.com.includes("/") ? item.com : `${item.com}/1001`) : "",
         poll: item?.poll || "1",
         liftMode: "最多16层",
         sn: item?.sn || "",
@@ -3049,6 +3283,7 @@
       }, { title: "编辑设备信息", liftReadonly: true });
       document.getElementById("ctlAddMask").classList.add("show");
     }
+    document.getElementById("ctlAdd").addEventListener("click", () => openCtlAddDialog());
     document.getElementById("ctlPickAdd").addEventListener("click", () => {
       if (!controllerPool.length) { toast("暂无可选设备"); return; }
       openPicker({
@@ -3942,6 +4177,62 @@
       termPager.paint();
       toast("设置参数成功");
     });
+    const TERM_PKG_APPLY = ["电梯呼梯屏终端365(MQTT)"];
+    let termProgramPackages = [
+      { id: "tpkg1", name: "365.AMP", version: "1.0.8.0", apply: "电梯呼梯屏终端365(MQTT)", remark: "稳定版", label: "365.AMP(1.0.8.0)", fileName: "365.AMP_1.0.8.0.bin" },
+      { id: "tpkg2", name: "365_ANMP", version: "1.1.18", apply: "电梯呼梯屏终端365(MQTT)", remark: "当前常用版本", label: "365_ANMP(1.1.18)", fileName: "365_ANMP_1.1.18.bin" },
+      { id: "tpkg3", name: "OTHER.FW", version: "2.0.0", apply: "其他终端类型", remark: "演示：不应出现在365设备升级列表", label: "OTHER.FW(2.0.0)", fileName: "OTHER.FW_2.0.0.bin" }
+    ];
+    let termUpgradeRow = null;
+    function termPkgOptionLabel(pkg) {
+      return pkg.label || `${pkg.name}(${pkg.version})`;
+    }
+    function termPkgsForDeviceType(type) {
+      return termProgramPackages.filter((item) => item.apply === type);
+    }
+    function renderTermUpgradeVersions(selectedId) {
+      const type = termUpgradeRow?.type || TERM_PKG_APPLY[0];
+      const list = termPkgsForDeviceType(type);
+      const select = document.getElementById("termUpgradeVersion");
+      if (!list.length) {
+        select.innerHTML = `<option value="">暂无可用程序包，请先上传</option>`;
+        return;
+      }
+      const prefer = selectedId && list.some((item) => item.id === selectedId)
+        ? selectedId
+        : (list.find((item) => item.version && termUpgradeRow?.sw && String(termUpgradeRow.sw).includes(item.version))?.id || list[0].id);
+      select.innerHTML = list.map((item) => `<option value="${esc(item.id)}"${item.id === prefer ? " selected" : ""}>${esc(termPkgOptionLabel(item))}</option>`).join("");
+    }
+    function openTermUpgradeDialog(row) {
+      termUpgradeRow = row;
+      renderTermUpgradeVersions();
+      document.getElementById("termUpgradeMask").classList.add("show");
+    }
+    function fillTermPkgApplyOptions(preferred) {
+      const select = document.getElementById("termPkgApply");
+      const options = Array.from(new Set([...(TERM_TYPES || []), ...TERM_PKG_APPLY, preferred].filter(Boolean)));
+      select.innerHTML = `<option value="">请选择</option>${options.map((item) => `<option value="${esc(item)}"${item === preferred ? " selected" : ""}>${esc(item)}</option>`).join("")}`;
+    }
+    function parseTermPkgFileMeta(fileName) {
+      const base = String(fileName || "").replace(/\.[^.]+$/, "");
+      const versionMatch = base.match(/(\d+(?:\.\d+){1,3})/);
+      const version = versionMatch ? versionMatch[1] : "";
+      let name = base;
+      if (version) name = base.replace(version, "").replace(/[_\-\s]+$/g, "").replace(/^[_\-\s]+/g, "") || base;
+      return { name: name || base, version };
+    }
+    function openTermPkgUploadDialog() {
+      document.getElementById("termPkgFileName").value = "";
+      document.getElementById("termPkgFile").value = "";
+      document.getElementById("termPkgName").value = "";
+      document.getElementById("termPkgVersion").value = "";
+      document.getElementById("termPkgRemark").value = "";
+      const applyType = termUpgradeRow?.type || TERM_PKG_APPLY[0];
+      fillTermPkgApplyOptions(applyType);
+      const applySelect = document.getElementById("termPkgApply");
+      applySelect.disabled = !!termUpgradeRow;
+      document.getElementById("termPkgUploadMask").classList.add("show");
+    }
     bindMore("termMore", (action) => {
       if (action === "edit") {
         const row = requireOne(selectedTerm, TERMINALS);
@@ -3958,6 +4249,62 @@
         const row = requireOne(selectedTerm, TERMINALS);
         if (!row) return;
         openTermHardware(row);
+      } else if (action === "upgrade") {
+        const row = requireOne(selectedTerm, TERMINALS);
+        if (!row) return;
+        openTermUpgradeDialog(row);
+      }
+    });
+    document.getElementById("termUpgradeUploadBtn").addEventListener("click", () => openTermPkgUploadDialog());
+    document.getElementById("termUpgradeStart").addEventListener("click", () => {
+      if (!termUpgradeRow) return;
+      const pkg = termPkgsForDeviceType(termUpgradeRow.type).find((item) => item.id === document.getElementById("termUpgradeVersion").value);
+      if (!pkg) { toast("请选择程序版本，或点击 + 上传程序包"); return; }
+      if (termUpgradeRow.online === "离线") { toast("设备离线，无法升级"); return; }
+      openConfirm(`确认将【${termUpgradeRow.name}】从 ${termUpgradeRow.sw || "未知"} 升级到 ${termPkgOptionLabel(pkg)}？`, () => {
+        termUpgradeRow.sw = termPkgOptionLabel(pkg);
+        termPager.paint();
+        document.getElementById("termUpgradeMask").classList.remove("show");
+        toast("升级任务已创建，下发成功");
+      });
+    });
+    document.getElementById("termPkgBrowse").addEventListener("click", () => {
+      document.getElementById("termPkgFile").click();
+    });
+    document.getElementById("termPkgFile").addEventListener("change", (e) => {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      document.getElementById("termPkgFileName").value = file.name;
+      const meta = parseTermPkgFileMeta(file.name);
+      if (meta.name) document.getElementById("termPkgName").value = meta.name;
+      if (meta.version) document.getElementById("termPkgVersion").value = meta.version;
+    });
+    document.getElementById("termPkgSave").addEventListener("click", () => {
+      const fileName = document.getElementById("termPkgFileName").value.trim();
+      const name = document.getElementById("termPkgName").value.trim();
+      const version = document.getElementById("termPkgVersion").value.trim();
+      const apply = document.getElementById("termPkgApply").value;
+      const remark = document.getElementById("termPkgRemark").value.trim();
+      if (!fileName) { toast("请选择程序文件"); return; }
+      if (!name) { toast("请填写程序名称"); return; }
+      if (!version) { toast("请填写程序版本"); return; }
+      const finalApply = termUpgradeRow?.type || apply || TERM_PKG_APPLY[0];
+      if (!finalApply) { toast("请选择程序适用"); return; }
+      const pkg = {
+        id: "tpkg" + nid(),
+        name,
+        version,
+        apply: finalApply,
+        remark,
+        fileName,
+        label: `${name}(${version})`
+      };
+      termProgramPackages.unshift(pkg);
+      document.getElementById("termPkgApply").disabled = false;
+      document.getElementById("termPkgUploadMask").classList.remove("show");
+      toast("程序包上传成功");
+      if (document.getElementById("termUpgradeMask").classList.contains("show")) {
+        renderTermUpgradeVersions(pkg.id);
       }
     });
     bindMore("termInfo", (action) => {
@@ -4586,20 +4933,6 @@
         });
       });
     });
-    document.getElementById("efTasks").addEventListener("click", () => {
-      const elevator = currentElevator();
-      if (!elevator) return;
-      document.getElementById("taskTip").textContent = elevator.name + " · 最近下发记录";
-      const tasks = [
-        ["2026-10-26 09:12:08", "系统管理员", "楼层权限下发", "成功"],
-        ["2026-10-25 18:02:41", "系统管理员", "参数同步", "成功"],
-        ["2026-10-24 11:20:03", "系统管理员", "楼层权限下发", "失败"]
-      ];
-      document.getElementById("taskBody").innerHTML = tasks.map((task) => `
-        <tr><td>${task[0]}</td><td>${task[1]}</td><td>${task[2]}</td><td class="${task[3] === "成功" ? "result-ok" : "result-fail"}">${task[3]}</td></tr>`).join("");
-      document.getElementById("taskMask").classList.add("show");
-    });
-
     const REQ_DOCS = {
       controller: [
         "【新增/编辑设备信息】",
@@ -4622,7 +4955,13 @@
         "1. 新增与编辑共用同一套字段（基础信息 + 高级设置）。",
         "2. 双击列表行或「更多操作-编辑」打开编辑弹窗。",
         "3. 「修改设备参数」为设备侧参数读取/下发，与资料编辑区分。",
-        "4. 设备密码、序列号等必填项按表单校验提示处理。"
+        "4. 设备密码、序列号等必填项按表单校验提示处理。",
+        "",
+        "【设备程序升级】",
+        "1. 入口：更多操作 → 设备程序升级；需先勾选一台设备。",
+        "2. 升级弹窗仅选择「程序版本」；下拉只列出适用当前设备类型的程序包；右侧「+」打开上传程序包。",
+        "3. 上传弹窗填写程序文件、名称、版本；适用类型默认当前设备；保存后返回升级弹窗并自动选中新版本。",
+        "4. 点「保存」确认后下发升级任务。"
       ].join("\n"),
       group: [
         "【电梯组】",
@@ -4766,6 +5105,14 @@
       URL.revokeObjectURL(url);
     }
 
+    function getHelpExportFilename() {
+      try {
+        const name = decodeURIComponent((location.pathname || "").split("/").pop() || "");
+        if (name && /\.html?$/i.test(name)) return name;
+      } catch (e) {}
+      return "index.html";
+    }
+
     document.getElementById("btnExportHelpDocs").addEventListener("click", async (e) => {
       e.stopPropagation();
       try {
@@ -4775,12 +5122,181 @@
           return;
         }
         const html = await buildHtmlWithHelpDocs(docs);
-        const stamp = new Date().toISOString().slice(0, 10);
-        downloadTextFile(`index-含需求说明-${stamp}.html`, html);
+        downloadTextFile(getHelpExportFilename(), html);
         toast(`已导出 ${filled}/${total} 份需求说明，请用该文件发布`);
       } catch (err) {
         toast("导出失败，请重试");
       }
+    });
+
+    const PD_POINT_OPTIONS = ["A栋1层", "A栋2层", "A栋3层", "A栋4层", "A栋5层", "B栋-8梯2层-前门", "B栋-8梯3层-前门"];
+    const PD_FLOOR_OPTIONS = ["1层", "2层", "3层", "4层", "5层", "14层"];
+    const PD_ROWS = Array.from({ length: 48 }, (_, i) => {
+      const floorNo = (i % 5) + 1;
+      const ok = i % 7 !== 0;
+      const waiting = i % 11 === 0;
+      const downloadStatus = waiting ? "下载中" : (ok ? "成功" : "失败");
+      const personType = i % 4 === 0 ? "访客" : (i % 3 === 0 ? "外部人员" : "内部人员");
+      const dept = personType === "访客" ? "" : (i % 2 === 0 ? "行政部" : "工程部");
+      const name = personType === "访客" ? "小达" : (i % 2 === 0 ? "张实秀" : "陈利伟");
+      const code = personType === "访客" ? ("tourist_" + (5035676 + i)) : ("P" + String(10001 + i));
+      const doneAt = ok || waiting ? `2026-11-23 ${String(16 + (i % 3)).padStart(2, "0")}:${String(40 + (i % 20)).padStart(2, "0")}:${String(10 + (i % 50)).padStart(2, "0")}` : "";
+      return {
+        id: "pd-" + (i + 1),
+        type: "楼点",
+        name: "A栋" + floorNo + "层",
+        elevator: "A梯",
+        timeGroup: i % 2 === 0 ? "低(low)" : "全天通行",
+        personName: name,
+        personCode: code,
+        dept,
+        personType,
+        deviceName: i % 2 === 0 ? "14楼呼梯控制器B" : "A梯控制器",
+        downloadStatus,
+        downloadTime: doneAt,
+        successTotal: downloadStatus === "成功" ? "1/1" : (downloadStatus === "失败" ? "0/1" : "0/1"),
+        floorCount: 1,
+        permStart: "2025-01-01 00:00:00",
+        permExpire: "2099-12-31 23:59:59",
+        permStatus: downloadStatus === "成功" ? "有权限" : "无权限",
+        detail: {
+          controller: i % 2 === 0 ? "14楼呼梯控制器B" : "A梯控制器",
+          card: "卡号 " + (100000 + i),
+          remark: downloadStatus === "失败" ? "设备离线，下发失败" : "权限已同步至控制器"
+        }
+      };
+    });
+    let pdFiltered = PD_ROWS.slice();
+    const pdExpanded = new Set();
+    const pdQuery = {
+      point: "",
+      floor: ""
+    };
+    function pdStatusClass(status) {
+      if (status === "成功") return "pd-status-ok";
+      if (status === "失败") return "pd-status-fail";
+      if (status === "下载中") return "pd-status-wait";
+      return "";
+    }
+    function renderPdBody(slice) {
+      const body = document.getElementById("pdBody");
+      if (!slice.length) {
+        body.innerHTML = emptyRow(16);
+        return;
+      }
+      body.innerHTML = slice.map((row) => {
+        const open = pdExpanded.has(row.id);
+        return `<tr data-id="${esc(row.id)}">
+          <td><button class="expand-btn" type="button" data-pd-expand="${esc(row.id)}">${open ? "−" : "+"}</button></td>
+          <td>${esc(row.type)}</td>
+          <td title="${esc(row.name)}">${esc(row.name)}</td>
+          <td>${esc(row.elevator)}</td>
+          <td>${esc(row.timeGroup)}</td>
+          <td>${esc(row.personName)}</td>
+          <td title="${esc(row.personCode)}">${esc(row.personCode)}</td>
+          <td>${esc(row.dept || "")}</td>
+          <td>${esc(row.personType)}</td>
+          <td title="${esc(row.deviceName)}">${esc(row.deviceName)}</td>
+          <td class="${pdStatusClass(row.downloadStatus)}">${esc(row.downloadStatus)}</td>
+          <td>${esc(row.downloadTime || "-")}</td>
+          <td>${esc(row.successTotal)}</td>
+          <td>${esc(row.floorCount)}</td>
+          <td>${esc(row.permStart)}</td>
+          <td>${esc(row.permExpire)}</td>
+        </tr>
+        ${open ? `<tr class="pd-detail-row" data-detail-for="${esc(row.id)}">
+          <td colspan="16">
+            <div class="pd-detail-grid">
+              <div><span class="k">控制器</span>${esc(row.detail.controller)}</div>
+              <div><span class="k">凭证</span>${esc(row.detail.card)}</div>
+              <div><span class="k">备注</span>${esc(row.detail.remark)}</div>
+            </div>
+          </td>
+        </tr>` : ""}`;
+      }).join("");
+    }
+    function pdCollectFilter() {
+      const statusRadio = document.querySelector('input[name="pdPermStatus"]:checked');
+      return {
+        start: document.getElementById("pdStart").value,
+        end: document.getElementById("pdEnd").value,
+        permStatus: statusRadio ? statusRadio.value : "",
+        downloadStatus: document.getElementById("pdDownloadStatus").value,
+        dept: document.getElementById("pdDept").value,
+        person: document.getElementById("pdPerson").value.trim().toLowerCase(),
+        expireStart: document.getElementById("pdExpireStart").value,
+        expireEnd: document.getElementById("pdExpireEnd").value,
+        point: pdQuery.point,
+        floor: pdQuery.floor,
+        personType: document.getElementById("pdPersonType").value
+      };
+    }
+    function pdApplyFilter() {
+      const f = pdCollectFilter();
+      pdFiltered = PD_ROWS.filter((row) => {
+        if (f.permStatus && row.permStatus !== f.permStatus) return false;
+        if (f.downloadStatus && row.downloadStatus !== f.downloadStatus) return false;
+        if (f.dept && row.dept !== f.dept) return false;
+        if (f.personType && row.personType !== f.personType) return false;
+        if (f.point && row.name !== f.point) return false;
+        if (f.floor && !row.name.includes(f.floor.replace("层", ""))) return false;
+        if (f.person) {
+          const hit = row.personName.toLowerCase().includes(f.person) || row.personCode.toLowerCase().includes(f.person);
+          if (!hit) return false;
+        }
+        return true;
+      });
+      pdExpanded.clear();
+      pdPager.reset();
+    }
+    function pdResetFilter() {
+      document.getElementById("pdStart").value = "";
+      document.getElementById("pdEnd").value = "";
+      document.getElementById("pdExpireStart").value = "";
+      document.getElementById("pdExpireEnd").value = "";
+      document.getElementById("pdDownloadStatus").value = "";
+      document.getElementById("pdDept").value = "";
+      document.getElementById("pdPerson").value = "";
+      document.getElementById("pdPersonType").value = "";
+      document.getElementById("pdPoint").value = "";
+      document.getElementById("pdFloor").value = "";
+      pdQuery.point = "";
+      pdQuery.floor = "";
+      const first = document.querySelector('input[name="pdPermStatus"][value=""]');
+      if (first) first.checked = true;
+      pdFiltered = PD_ROWS.slice();
+      pdExpanded.clear();
+      pdPager.reset();
+    }
+    const pdPager = createPager(document.getElementById("pdPager"), () => pdFiltered);
+    pdPager.setRenderer(renderPdBody);
+    document.getElementById("pdSearch").addEventListener("click", () => {
+      pdApplyFilter();
+      toast("查询完成");
+    });
+    document.getElementById("pdReset").addEventListener("click", () => {
+      pdResetFilter();
+      toast("已重置");
+    });
+    document.getElementById("pdBody").addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-pd-expand]");
+      if (!btn) return;
+      const id = btn.dataset.pdExpand;
+      if (pdExpanded.has(id)) pdExpanded.delete(id);
+      else pdExpanded.add(id);
+      renderPdBody(pdPager.last());
+    });
+    document.getElementById("pdPoint").addEventListener("click", () => {
+      const current = pdQuery.point;
+      const next = PD_POINT_OPTIONS[(PD_POINT_OPTIONS.indexOf(current) + 1) % PD_POINT_OPTIONS.length];
+      pdQuery.point = next;
+      document.getElementById("pdPoint").value = next;
+    });
+    document.getElementById("pdFloor").addEventListener("click", () => {
+      const current = pdQuery.floor;
+      const next = PD_FLOOR_OPTIONS[(PD_FLOOR_OPTIONS.indexOf(current) + 1) % PD_FLOOR_OPTIONS.length];
+      pdQuery.floor = next;
+      document.getElementById("pdFloor").value = next;
     });
 
     mountReqPanels();
@@ -4789,6 +5305,7 @@
     termPager.paint();
     gfPager.paint();
     efPager.paint();
+    pdPager.paint();
     renderGroupTree();
     renderElevatorTree();
   </script></body></html>
