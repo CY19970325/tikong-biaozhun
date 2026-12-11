@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-CN"><head>
-<script id="help-doc-export-data">window.__HELP_DOC_EXPORT__={"tk-req-doc-controller":"【列表】\n1、电梯控制器列表增加设备序列号\n2、关键词搜索支持模糊搜索设备名称、编号、设备序列号\n3、更多操作增加更换设备硬件\n参考门禁控制器-更换设备硬件，去掉设备IP，序列号取所有已接入系统同类型的设备，支持模糊搜索\n不可选择已新增的设备\n4、增加信息维护\n增加批量读取设备信息（6503308）、批量同步设备时钟（6503309）、批量重新下载权限（6503310）\n5、批量读取设备信息\n可勾选多个设备，批量读取设备信息，参考门禁控制器-批量读取设备信息，去掉设备IP和MAC\n6、批量同步设备时钟\n可勾选多个设备，批量同步设备时钟，参考门禁控制器-批量同步设备时钟，去掉设备IP\n7、批量重新下载权限\n可勾选多个设备，批量重新下载梯控权限，参考门禁控制器-批量重新下载权限，去掉设备IP\n\n【新增/编辑设备信息】\n1、电梯控制器设备信息页面布局及参数调整（设备板号改为设备MAC）\n分为基本信息、电梯参数和高级设置\n2、电梯控制器新增时可选择控制层数及方式、绑定电梯及端口号绑定楼层、开门方向\n3、新增保存时端口号未绑定电梯楼层，二次弹窗提示 未绑定电梯楼层，确认新增？\n4、编辑时「电梯参数」页整块只读；改电梯参数请用「修改电梯参数」。\n5. 高级设置支持凭据默认（二维码、卡片），未勾选「人脸」凭据时，不展示「生物识别设备」。\n6.新增设备，勾选了联动，且端口绑定楼层，则下发设备参数，显示设备下发结果\n\n【修改电梯参数】\n1、可修改控制层数及方式、绑定电梯及端口号绑定楼层、开门方向\n2、电梯后增加「联动梯组公共楼层配置」，默认勾选。勾选则电梯控制器绑定电梯后，对应梯组公共楼层设置，则给该电梯控制器也下发公共楼层参数，保存成功后显示设备下发结果（端口未绑定楼层则不下发）\n\n【修改设备参数】\n1. 先读取后设置；读失败或未读取时不可设置。\n2. 每次进入弹窗需重新读取。\n3. 无需读取也可显示：端口号、上次下发、绑定楼层、楼层号。\n4. 读取公共楼层、设置公共楼层需读取成功后才可用（设置公共楼层的选项默认取上次下发）。\n5.设置完楼层后点击设置参数，弹窗展示下发结果\n","tk-req-doc-terminal":"【列表】\n1、呼梯终端\n增加修改设备参数（6503406）\n增加更多操作，更多操作 编辑、删除、设备程序升级（6503410）更换设备硬件（6503405）\n增加信息维护，信息维护增加批量读取设备信息（6503407）、批量设置设备密码（6503408）、批量重新下载权限（6503409）\n2、更换设备硬件\n参考门禁-生物识别设备-更换设备硬件，给呼梯终端更换硬件，序列号取所有已接入系统同类型的设备，支持模糊搜索，不可选择已新增的设备\n3、批量读取设备信息\n可勾选多个设备，批量读取设备信息，参考生物识别设备-批量读取设备信息\n4、批量设置设备密码\n可勾选多个设备，批量设置设备密码，参考生物识别设备-批量设置设备密码\n5、批量重新下载权限\n可勾选多个设备，批量重新下载权限，参考生物识别设备-批量重新下载权限\n\n【新增/编辑呼梯终端】\n1、新增、编辑呼梯终端页面参数及排版调整，去掉识别参数，增加高级设置\n\n【修改设备参数】\n1、修改设备参数\n先读取设备参数再设置设备参数\n参数分两个页签，设备通用参数和楼层参数\n2、楼层参数\n读取设备的设备位置，先读后设\n读取到的数据已删除，页面回显，下拉选项过滤已删除数据，同时提示 设备位置已删除，请重新选择后设置（详见  HT900   呼梯终端示例）","tk-req-doc-group":"【电梯组】\n1、电梯组新增楼层、电梯组删除楼层、电梯组编辑楼层（楼层名称、开门方向、公共楼层）、电梯组设置乘梯控制时会给相关设备下发参数，显示对应设备的下发结果，可勾选多台设备点击下发触发参数的重新下发","tk-req-doc-elevator":"【电梯】\n1、列表去掉控制字段\n2、删除楼层\n删除绑定电梯控制器的电梯楼层会给设备下发参数\n返回下发结果，可勾选设备重新下发","tk-req-doc-syslog":"【日志管理 / 系统审计日志】\n1. 入口：顶部「系统管理」→ 侧栏「日志管理」。\n2. 支持按日志时间、操作结果、业务应用、模块、功能点、操作类型、操作员、操作描述筛选。\n3. 业务应用=梯控业务、模块=电梯与楼层管理 时，记录以下功能点日志：\n   - 增加｜电梯组停靠楼层增加：【梯组名称】新增【楼层名称】，【设备名称】下发成功/失败\n   - 删除｜电梯组停靠楼层删除：【梯组名称】删除【楼层名称、楼层名称】，【设备名称】下发成功/失败\n   - 增加｜电梯组停靠楼层批量增加：【梯组名称】批量新增【楼层名称、楼层名称】，【设备名称】下发成功/失败\n   - 修改｜电梯组停靠楼层编辑：编辑【梯组名称】【楼层名称】，【设备名称】下发成功/失败\n   - 删除｜电梯楼层删除：删除【电梯名称】的【楼层名称、楼层名称】，【设备名称】下发成功/失败\n4. 操作描述只展示【】内实际名称/结果文案（如梯组名、楼层名、设备名）。\n5. 按设备拆分日志：一次下发涉及多个设备时，每个设备各记一条；操作结果按该设备成功/失败记，不合并为「部分失败」。"};</script>
+<script id="help-doc-export-data">window.__HELP_DOC_EXPORT__={"tk-req-doc-controller":"【列表】\n1、电梯控制器列表增加设备序列号\n2、关键词搜索支持模糊搜索设备名称、编号、设备序列号\n3、更多操作增加更换设备硬件\n参考门禁控制器-更换设备硬件，去掉设备IP，序列号取所有已接入系统同类型的设备，支持模糊搜索\n不可选择已新增的设备\n4、增加信息维护\n增加批量读取设备信息（6503308）、批量同步设备时钟（6503309）、批量重新下载权限（6503310）\n5、批量读取设备信息\n可勾选多个设备，批量读取设备信息，参考门禁控制器-批量读取设备信息，去掉设备IP和MAC\n6、批量同步设备时钟\n可勾选多个设备，批量同步设备时钟，参考门禁控制器-批量同步设备时钟，去掉设备IP\n7、批量重新下载权限\n可勾选多个设备，批量重新下载梯控权限，参考门禁控制器-批量重新下载权限，去掉设备IP\n\n【新增/编辑设备信息】\n1、电梯控制器设备信息页面布局及参数调整（设备板号改为设备MAC）\n分为基本信息、电梯参数和高级设置\n2、电梯控制器新增时可选择控制层数及方式、绑定电梯及端口号绑定楼层、开门方向\n3、新增保存时端口号未绑定电梯楼层，二次弹窗提示 未绑定电梯楼层，确认新增？\n4、编辑时「电梯参数」页整块只读；改电梯参数请用「修改电梯参数」。\n5. 高级设置支持凭据默认（二维码、卡片），未勾选「人脸」凭据时，不展示「生物识别设备」。\n6.新增设备，勾选了联动，且端口绑定楼层，则下发设备参数，显示设备下发结果\n\n【修改电梯参数】\n1、可修改控制层数及方式、绑定电梯及端口号绑定楼层、开门方向\n2、电梯后增加「联动梯组公共楼层配置」，默认勾选。勾选则电梯控制器绑定电梯后，对应梯组公共楼层设置，则给该电梯控制器也下发公共楼层参数，保存成功后显示设备下发结果（端口未绑定楼层则不下发）\n\n【修改设备参数】\n1. 先读取后设置；读失败或未读取时不可设置。\n2. 每次进入弹窗需重新读取。\n3. 无需读取也可显示：端口号、上次下发、绑定楼层、楼层号。\n4. 读取公共楼层、设置公共楼层需读取成功后才可用（设置公共楼层的选项默认取上次下发）。\n5.设置完楼层后点击设置参数，弹窗展示下发结果\n","tk-req-doc-terminal":"【列表】\n1、呼梯终端\n增加修改设备参数（6503406）\n增加更多操作，更多操作 编辑、删除、设备程序升级（6503410）更换设备硬件（6503405）\n增加信息维护，信息维护增加批量读取设备信息（6503407）、批量设置设备密码（6503408）、批量重新下载权限（6503409）\n2、更换设备硬件\n参考门禁-生物识别设备-更换设备硬件，给呼梯终端更换硬件，序列号取所有已接入系统同类型的设备，支持模糊搜索，不可选择已新增的设备\n3、批量读取设备信息\n可勾选多个设备，批量读取设备信息，参考生物识别设备-批量读取设备信息\n4、批量设置设备密码\n可勾选多个设备，批量设置设备密码，参考生物识别设备-批量设置设备密码\n5、批量重新下载权限\n可勾选多个设备，批量重新下载权限，参考生物识别设备-批量重新下载权限\n6、设备程序升级\n参照门禁-生物识别设备的设备程序升级做\n\n【新增/编辑呼梯终端】\n1、新增、编辑呼梯终端页面参数及排版调整，去掉识别参数，增加高级设置\n\n【修改设备参数】\n1、修改设备参数\n先读取设备参数再设置设备参数\n参数分两个页签，设备通用参数和楼层参数\n2、楼层参数\n读取设备的设备位置，先读后设\n读取到的数据已删除，页面回显，下拉选项过滤已删除数据，同时提示 设备位置已删除，请重新选择后设置（详见  HT900   呼梯终端示例）","tk-req-doc-group":"【电梯组】\n1、电梯组新增楼层、电梯组删除楼层、电梯组编辑楼层（楼层名称、开门方向、公共楼层）、电梯组设置乘梯控制时会给相关设备下发参数，显示对应设备的下发结果，可勾选多台设备点击下发触发参数的重新下发","tk-req-doc-elevator":"【电梯】\n1、列表去掉控制字段\n2、删除楼层\n删除绑定电梯控制器的电梯楼层会给设备下发参数\n返回下发结果，可勾选设备重新下发","tk-req-doc-syslog":"【日志管理 / 系统审计日志】\n1. 入口：顶部「系统管理」→ 侧栏「日志管理」。\n2. 支持按日志时间、操作结果、业务应用、模块、功能点、操作类型、操作员、操作描述筛选。\n3. 业务应用=梯控业务、模块=电梯与楼层管理 时，记录以下功能点日志：\n   - 增加｜电梯组停靠楼层增加：【梯组名称】新增【楼层名称】，【设备名称】下发成功/失败\n   - 删除｜电梯组停靠楼层删除：【梯组名称】删除【楼层名称、楼层名称】，【设备名称】下发成功/失败\n   - 增加｜电梯组停靠楼层批量增加：【梯组名称】批量新增【楼层名称、楼层名称】，【设备名称】下发成功/失败\n   - 修改｜电梯组停靠楼层编辑：编辑【梯组名称】【楼层名称】，【设备名称】下发成功/失败\n   - 删除｜电梯楼层删除：删除【电梯名称】的【楼层名称、楼层名称】，【设备名称】下发成功/失败\n4. 操作描述只展示【】内实际名称/结果文案（如梯组名、楼层名、设备名）。\n5. 按设备拆分日志：一次下发涉及多个设备时，每个设备各记一条；操作结果按该设备成功/失败记，不合并为「部分失败」。"};</script>
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -632,6 +632,10 @@
     .loc-line { display: flex; align-items: center; gap: 8px; width: 100%; }
     .loc-line .full-select { flex: 1; width: 0; min-width: 0; }
     .loc-warn { color: #f56c6c; font-size: 12px; line-height: 1.5; margin-top: 4px; }
+    .gf-name-formula { display: flex; align-items: center; gap: 6px; width: 100%; }
+    .gf-name-formula .el-input-inner { flex: 1; width: 0; min-width: 0; }
+    .gf-name-formula .gf-offset { flex: 0 0 80px; width: 80px; }
+    .gf-name-formula .gf-op { color: var(--text-regular); font-size: 13px; white-space: nowrap; }
     .map-table { border: 1px solid var(--border-light); margin-top: 8px; max-height: 280px; overflow: auto; }
     .map-table .data-table { min-width: 100%; }
     .map-table .full-select { width: 100%; height: 28px; }
@@ -807,7 +811,6 @@
           <div class="submenu-list">
             <div class="menu-item" data-key="auth">梯控授权</div>
             <div class="menu-item" data-key="perm">梯控权限</div>
-            <div class="menu-item" data-key="perm-download">梯控权限下载查询</div>
           </div>
         </div>
         <div class="submenu open">
@@ -820,10 +823,6 @@
             <div class="menu-item" data-key="action-event">梯控动作事件查询</div>
             <div class="menu-item" data-key="device-event">梯控设备事件查询</div>
           </div>
-        </div>
-        <div class="menu-item" data-key="oplog">
-          <svg class="menu-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M4 6h16v2H4zm0 5h16v2H4zm2 5h12v2H6z"></path></svg>
-          操作记录
         </div>
         <div class="submenu open">
           <div class="submenu-title">
@@ -1050,6 +1049,7 @@
                 <table class="data-table">
                   <thead>
                     <tr>
+                      <th class="col-check"><input type="checkbox" id="gfCheckAll"></th>
                       <th>楼层名称</th>
                       <th>编号</th>
                       <th>楼层号</th>
@@ -1184,92 +1184,6 @@
             </table>
           </div>
           <div class="pager" id="logPager"></div>
-        </div>
-      </section>
-
-      <section class="page-wrap" data-page="perm-download">
-        <div class="page-card">
-          <div class="page-title">梯控权限下载查询</div>
-          <div class="filter-bar gray stack" id="pdFilter">
-            <div class="filter-row">
-              <span class="filter-label">开始时间</span>
-              <input class="el-input-inner" type="datetime-local" id="pdStart" step="1" style="width:180px">
-              <span class="filter-label">结束时间</span>
-              <input class="el-input-inner" type="datetime-local" id="pdEnd" step="1" style="width:180px">
-              <span class="filter-label">权限状态</span>
-              <div class="check-group">
-                <label class="check-item"><input type="radio" name="pdPermStatus" value="" checked=""> 未知</label>
-                <label class="check-item"><input type="radio" name="pdPermStatus" value="有权限"> 有权限</label>
-                <label class="check-item"><input type="radio" name="pdPermStatus" value="无权限"> 无权限</label>
-              </div>
-              <select class="full-select" id="pdDownloadStatus" style="width:160px">
-                <option value="">请选择下载状态</option>
-                <option value="成功">成功</option>
-                <option value="失败">失败</option>
-                <option value="下载中">下载中</option>
-                <option value="未下载">未下载</option>
-              </select>
-              <select class="full-select" id="pdDept" style="width:140px">
-                <option value="">请选择部门</option>
-                <option value="行政部">行政部</option>
-                <option value="工程部">工程部</option>
-                <option value="访客">访客</option>
-              </select>
-              <input class="el-input-inner" id="pdPerson" placeholder="请输入人员编号/姓名" style="width:180px">
-            </div>
-            <div class="filter-row">
-              <span class="filter-label">失效时间</span>
-              <div class="time-range">
-                <input class="el-input-inner" type="datetime-local" id="pdExpireStart" step="1">
-                <span class="range-sep">至</span>
-                <input class="el-input-inner" type="datetime-local" id="pdExpireEnd" step="1">
-              </div>
-              <span class="filter-label">楼点</span>
-              <div class="picker-field">
-                <input class="el-input-inner" id="pdPoint" placeholder="请选择楼点" readonly="">
-                <svg class="picker-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"></path></svg>
-              </div>
-              <span class="filter-label">楼层</span>
-              <div class="picker-field">
-                <input class="el-input-inner" id="pdFloor" placeholder="请选择楼层" readonly="">
-                <svg class="picker-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"></path></svg>
-              </div>
-              <select class="full-select" id="pdPersonType" style="width:160px">
-                <option value="">请选择人员类型</option>
-                <option value="内部人员">内部人员</option>
-                <option value="访客">访客</option>
-                <option value="外部人员">外部人员</option>
-              </select>
-              <button class="btn btn-primary" id="pdSearch" type="button">查询</button>
-              <button class="btn" id="pdReset" type="button">重置</button>
-            </div>
-          </div>
-          <div class="table-wrap">
-            <table class="data-table wide" id="pdTable">
-              <thead>
-                <tr>
-                  <th style="width:40px"></th>
-                  <th style="min-width:70px">类型</th>
-                  <th style="min-width:110px">名称</th>
-                  <th style="min-width:90px">所属电梯</th>
-                  <th style="min-width:110px">所属时段组</th>
-                  <th style="min-width:90px">人员姓名</th>
-                  <th style="min-width:140px">人员编号</th>
-                  <th style="min-width:100px">部门名称</th>
-                  <th style="min-width:90px">人员类型</th>
-                  <th style="min-width:140px">设备名称</th>
-                  <th style="min-width:90px">下载状态</th>
-                  <th style="min-width:160px">下载完成时间</th>
-                  <th style="min-width:100px">成功数/总数</th>
-                  <th style="min-width:90px">楼层数量</th>
-                  <th style="min-width:160px">权限开始时间</th>
-                  <th style="min-width:160px">权限失效时间</th>
-                </tr>
-              </thead>
-              <tbody id="pdBody"></tbody>
-            </table>
-          </div>
-          <div class="pager" id="pdPager"></div>
         </div>
       </section>
 
@@ -1456,21 +1370,6 @@
       <div class="modal-footer">
         <button class="btn" type="button" data-close="formMask">取消</button>
         <button class="btn btn-primary" id="formOk" type="button">确定</button>
-      </div>
-    </div>
-  </div>
-  <div class="modal-mask" id="pickerMask">
-    <div class="modal modal-lg">
-      <div class="modal-header"><span id="pickerTitle">选择设备新增</span><span class="modal-close" data-close="pickerMask">×</span></div>
-      <div class="modal-body">
-        <div class="picker-bar">
-          <input class="el-input-inner" id="pickerKeyword" placeholder="输入名称、编号搜索">
-        </div>
-        <div class="picker-table"><table class="data-table"><thead id="pickerHead"></thead><tbody id="pickerBody"></tbody></table></div>
-      </div>
-      <div class="modal-footer">
-        <button class="btn" type="button" data-close="pickerMask">取消</button>
-        <button class="btn btn-primary" id="pickerOk" type="button">确定</button>
       </div>
     </div>
   </div>
@@ -1885,6 +1784,58 @@
       </div>
     </div>
   </div>
+  <div class="modal-mask" id="gfBatchMask">
+    <div class="modal" style="width:520px">
+      <div class="modal-header"><span>停靠楼层 - 批量新增</span><span class="modal-close" data-close="gfBatchMask">×</span></div>
+      <div class="modal-body">
+        <div class="form-row" style="align-items:center">
+          <label class="form-label" style="width:100px">电梯组名称</label>
+          <div class="form-value"><span id="gfBatchGroupName" style="font-size:13px;color:var(--text-primary)"></span></div>
+        </div>
+        <div class="form-row">
+          <label class="form-label required" style="width:100px">起始楼层号</label>
+          <div class="form-value"><input class="el-input-inner" id="gfBatchStart" type="number"></div>
+        </div>
+        <div class="form-row">
+          <label class="form-label required" style="width:100px">新增楼层数</label>
+          <div class="form-value"><input class="el-input-inner" id="gfBatchCount" type="number" min="1" max="100"></div>
+        </div>
+        <div class="form-row">
+          <label class="form-label" style="width:100px">楼层名称</label>
+          <div class="form-value">
+            <div class="gf-name-formula">
+              <input class="el-input-inner" id="gfBatchPrefix" placeholder="前缀文字">
+              <span class="gf-op">+ 楼层号</span>
+              <input class="el-input-inner gf-offset" id="gfBatchOffset" type="number" placeholder="偏移量">
+              <span class="gf-op">+</span>
+              <input class="el-input-inner" id="gfBatchSuffix" placeholder="后缀文字">
+            </div>
+          </div>
+        </div>
+        <div class="form-row">
+          <label class="form-label required" style="width:100px">开门方向</label>
+          <div class="form-value">
+            <select class="full-select" id="gfBatchDoor">
+              <option value=""></option>
+              <option value="前门">前门</option>
+              <option value="后门">后门</option>
+              <option value="前后门">前后门</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row" style="align-items:flex-start">
+          <label class="form-label" style="width:100px;padding-top:6px">备注</label>
+          <div class="form-value">
+            <textarea class="form-textarea" id="gfBatchRemark" style="min-height:68px"></textarea>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn" type="button" data-close="gfBatchMask">取消</button>
+        <button class="btn btn-primary" id="gfBatchSave" type="button">确定</button>
+      </div>
+    </div>
+  </div>
   <div class="modal-mask" id="hwMask">
     <div class="modal">
       <div class="modal-header"><span>更换设备硬件</span><span class="modal-close" data-close="hwMask">×</span></div>
@@ -1982,10 +1933,8 @@
       "default-floor": "人员默认楼层",
       auth: "梯控授权",
       perm: "梯控权限",
-      "perm-download": "梯控权限下载查询",
       "action-event": "梯控动作事件查询",
       "device-event": "梯控设备事件查询",
-      oplog: "操作记录",
       "freight-channel": "货梯通道配置",
       "freight-record": "货梯预约记录",
       "sys-home": "首页",
@@ -1995,7 +1944,7 @@
       "sys-data": "数据选项管理",
       syslog: "日志管理"
     };
-    const REAL_PAGES = new Set(["controller", "terminal", "group", "elevator", "syslog", "perm-download"]);
+    const REAL_PAGES = new Set(["controller", "terminal", "group", "elevator", "syslog"]);
     const SYSTEM_PAGES = new Set(["sys-home", "sys-user", "sys-role", "sys-api", "sys-data", "syslog"]);
     const VIEW_DEFAULT = { lift: "controller", system: "syslog" };
     const CALL_GROUPS = ["达实大厦低区", "达实大厦高区", "金蝶大厦低区", "金蝶大厦高区"];
@@ -2234,7 +2183,7 @@
     const selectedTerm = new Set();
     const selectedEf = new Set();
     let selectedGroupId = "";
-    let groupFloorSelected = "";
+    const selectedGf = new Set();
     let selectedElevatorId = "e1";
     const expandedBuildings = new Set(BUILDINGS.map((b) => b.id));
     const expandedLiftBuildings = new Set(BUILDINGS.map((b) => b.id));
@@ -2244,7 +2193,6 @@
     let current = "controller";
     let formState = null;
     let confirmHandler = null;
-    let pickerState = null;
 
     function esc(value) {
       return String(value ?? "").replace(/[&<>"']/g, (ch) => ({
@@ -2387,7 +2335,7 @@
       input.checked = ids.length > 0 && ids.every((id) => selected.has(id));
       input.indeterminate = !input.checked && ids.some((id) => selected.has(id));
     }
-    function bindRowSelect(tbody, selected, rerender) {
+    function bindRowSelect(tbody, selected, onSync) {
       tbody.addEventListener("click", (e) => {
         const tr = e.target.closest("tr[data-id]");
         if (!tr) return;
@@ -2396,7 +2344,11 @@
           if (e.target.checked) selected.add(id); else selected.delete(id);
         } else if (selected.has(id)) selected.delete(id);
         else selected.add(id);
-        rerender();
+        const isSelected = selected.has(id);
+        tr.classList.toggle("selected", isSelected);
+        const cb = tr.querySelector('input[type="checkbox"]');
+        if (cb) cb.checked = isSelected;
+        if (onSync) onSync();
       });
     }
     function bindCheckAll(input, selected, getSlice, rerender) {
@@ -2526,25 +2478,6 @@
       document.getElementById("confirmText").textContent = text;
       confirmHandler = onOk;
       document.getElementById("confirmMask").classList.add("show");
-    }
-    function openPicker(opts) {
-      pickerState = { ...opts, selected: new Set(), keyword: "" };
-      document.getElementById("pickerTitle").textContent = opts.title || "选择设备新增";
-      document.getElementById("pickerKeyword").value = "";
-      document.getElementById("pickerHead").innerHTML = `<tr><th class="col-check"></th>${opts.columns.map((col) => `<th>${esc(col.label)}</th>`).join("")}</tr>`;
-      renderPicker();
-      document.getElementById("pickerMask").classList.add("show");
-    }
-    function renderPicker() {
-      if (!pickerState) return;
-      const keyword = pickerState.keyword.trim().toLowerCase();
-      const rows = pickerState.rows.filter((row) => !keyword || pickerState.columns.some((col) => String(row[col.key] ?? "").toLowerCase().includes(keyword)));
-      const body = document.getElementById("pickerBody");
-      body.innerHTML = rows.length ? rows.map((row) => `
-        <tr data-pool="${esc(row.poolId)}">
-          <td class="col-check"><input type="checkbox" ${pickerState.selected.has(row.poolId) ? "checked" : ""} /></td>
-          ${pickerState.columns.map((col) => `<td>${esc(row[col.key])}</td>`).join("")}
-        </tr>`).join("") : emptyRow(pickerState.columns.length + 1);
     }
     function batchConfirm(selected, label, done) {
       if (selected.size === 0) { toast("请先勾选记录"); return; }
@@ -2694,11 +2627,13 @@
       syncCheckAll(document.getElementById("termCheckAll"), selectedTerm, slice);
     }
     function renderGroupFloors(slice) {
-      document.getElementById("gfBody").innerHTML = !selectedGroupId ? emptyRow(6) : (slice.length ? slice.map((row) => `
-        <tr data-id="${esc(row.id)}" class="${groupFloorSelected === String(row.id) ? "selected" : ""}">
+      document.getElementById("gfBody").innerHTML = !selectedGroupId ? emptyRow(7) : (slice.length ? slice.map((row) => `
+        <tr data-id="${esc(row.id)}" class="${selectedGf.has(String(row.id)) ? "selected" : ""}">
+          <td class="col-check"><input type="checkbox" ${selectedGf.has(String(row.id)) ? "checked" : ""} /></td>
           <td>${esc(row.name)}</td><td>${esc(row.code)}</td><td>${esc(row.floorNo)}</td>
           <td>${esc(row.status)}</td><td>${esc(row.publicFloor)}</td><td>${esc(row.door)}</td>
-        </tr>`).join("") : emptyRow(6));
+        </tr>`).join("") : emptyRow(7));
+      syncCheckAll(document.getElementById("gfCheckAll"), selectedGf, selectedGroupId ? slice : []);
     }
     function renderElevatorFloors(slice) {
       const body = document.getElementById("efBody");
@@ -2775,50 +2710,15 @@
       const group = groupById(groupId);
       if (!group) return;
       selectedGroupId = group.id;
-      groupFloorSelected = "";
+      selectedGf.clear();
       closeGroupMenus();
       renderGroupTree();
       gfPager.reset();
-      openForm({
-        title: "电梯组 - 编辑",
-        width: "720px",
-        fields: groupFormFields(group),
-        onOk(data) {
-          const error = saveGroupFields(group, data, false);
-          if (error) return error;
-          expandedBuildings.add(data.buildingId);
-          renderGroupTree();
-          renderElevatorTree();
-          toast("保存成功");
-        }
-      });
     }
     function deleteElevatorGroup(groupId) {
       const group = groupById(groupId);
       if (!group) return;
       closeGroupMenus();
-      const liftCount = ELEVATORS.filter((item) => item.groupId === group.id).length;
-      const tip = liftCount
-        ? `确定删除电梯组「${group.name}」？其下 ${liftCount} 部电梯也将一并删除。`
-        : `确定删除电梯组「${group.name}」？`;
-      openConfirm(tip, () => {
-        for (let i = ELEVATORS.length - 1; i >= 0; i--) {
-          if (ELEVATORS[i].groupId === group.id) ELEVATORS.splice(i, 1);
-        }
-        const index = GROUPS.findIndex((item) => item.id === group.id);
-        if (index >= 0) GROUPS.splice(index, 1);
-        if (selectedGroupId === group.id) {
-          selectedGroupId = "";
-          groupFloorSelected = "";
-        }
-        if (selectedElevatorId && !elevatorById(selectedElevatorId)) selectedElevatorId = "";
-        selectedEf.clear();
-        renderGroupTree();
-        renderElevatorTree();
-        gfPager.reset();
-        efPager.reset();
-        toast("删除成功");
-      });
     }
     function renderElevatorTree() {
       const keyword = document.getElementById("elevSearch").value.trim();
@@ -2863,43 +2763,11 @@
       closeGroupMenus();
       renderElevatorTree();
       efPager.reset();
-      openForm({
-        title: "编辑电梯",
-        fields: [
-          { key: "groupId", label: "所属梯组", type: "select", required: true, placeholder: "请选择梯组", value: elevator.groupId || "", options: GROUPS.map((group) => ({ value: group.id, label: groupLabel(group) })) },
-          { key: "name", label: "电梯名称", required: true, value: elevator.name || "" },
-          { key: "code", label: "编号", required: true, value: elevator.code || "" }
-        ],
-        onOk(data) {
-          if (ELEVATORS.some((item) => item !== elevator && item.groupId === data.groupId && item.name === data.name)) return "该梯组下已存在同名电梯";
-          if (ELEVATORS.some((item) => item !== elevator && item.code === data.code)) return "编号已存在";
-          elevator.groupId = data.groupId;
-          elevator.name = data.name;
-          elevator.code = data.code;
-          const group = groupById(data.groupId);
-          if (group) {
-            expandedLiftBuildings.add(group.buildingId);
-            expandedLiftGroups.add(group.id);
-          }
-          renderElevatorTree();
-          efPager.reset();
-          toast("保存成功");
-        }
-      });
     }
     function deleteElevator(elevatorId) {
       const elevator = elevatorById(elevatorId);
       if (!elevator) return;
       closeGroupMenus();
-      openConfirm(`确定删除电梯「${elevator.name}」？`, () => {
-        const index = ELEVATORS.findIndex((item) => item.id === elevator.id);
-        if (index >= 0) ELEVATORS.splice(index, 1);
-        if (selectedElevatorId === elevator.id) selectedElevatorId = "";
-        selectedEf.clear();
-        renderElevatorTree();
-        efPager.reset();
-        toast("删除成功");
-      });
     }
 
     function currentGroup() {
@@ -3042,7 +2910,7 @@
     });
     document.addEventListener("keydown", (e) => {
       if (e.key !== "Escape") return;
-      ["formMask", "pickerMask", "confirmMask", "taskMask", "opsMask", "dispatchMask", "hwMask", "pwdMask", "termHwMask", "ctlAddMask", "ctlLiftMask", "ctlDeviceMask", "termAddMask", "termDeviceMask", "termUpgradeMask", "termPkgUploadMask"].forEach((id) => document.getElementById(id).classList.remove("show"));
+      ["formMask", "confirmMask", "taskMask", "opsMask", "dispatchMask", "hwMask", "pwdMask", "termHwMask", "ctlAddMask", "ctlLiftMask", "ctlDeviceMask", "termAddMask", "termDeviceMask", "termUpgradeMask", "termPkgUploadMask", "gfBatchMask"].forEach((id) => document.getElementById(id).classList.remove("show"));
       document.getElementById("hwSearch").classList.remove("open");
     });
     document.getElementById("formOk").addEventListener("click", () => {
@@ -3066,30 +2934,8 @@
       if (confirmHandler) confirmHandler();
       confirmHandler = null;
     });
-    document.getElementById("pickerKeyword").addEventListener("input", (e) => {
-      if (!pickerState) return;
-      pickerState.keyword = e.target.value;
-      renderPicker();
-    });
-    document.getElementById("pickerBody").addEventListener("click", (e) => {
-      const tr = e.target.closest("tr[data-pool]");
-      if (!tr || !pickerState) return;
-      const id = tr.dataset.pool;
-      if (e.target.type === "checkbox") {
-        if (e.target.checked) pickerState.selected.add(id); else pickerState.selected.delete(id);
-      } else if (pickerState.selected.has(id)) pickerState.selected.delete(id);
-      else pickerState.selected.add(id);
-      renderPicker();
-    });
-    document.getElementById("pickerOk").addEventListener("click", () => {
-      if (!pickerState) return;
-      const picked = pickerState.rows.filter((row) => pickerState.selected.has(row.poolId));
-      const result = pickerState.onOk(picked);
-      if (typeof result === "string") { toast(result); return; }
-      document.getElementById("pickerMask").classList.remove("show");
-    });
 
-    bindRowSelect(document.getElementById("ctlBody"), selectedCtl, () => ctlPager.paint());
+    bindRowSelect(document.getElementById("ctlBody"), selectedCtl, () => syncCheckAll(document.getElementById("ctlCheckAll"), selectedCtl, ctlPager.last()));
     bindCheckAll(document.getElementById("ctlCheckAll"), selectedCtl, () => ctlPager.last(), () => ctlPager.paint());
     document.getElementById("ctlBody").addEventListener("dblclick", (e) => {
       if (e.target.closest("input[type=checkbox]")) return;
@@ -3102,7 +2948,7 @@
       ctlPager.paint();
       openCtlEditDialog(row);
     });
-    bindRowSelect(document.getElementById("termBody"), selectedTerm, () => termPager.paint());
+    bindRowSelect(document.getElementById("termBody"), selectedTerm, () => syncCheckAll(document.getElementById("termCheckAll"), selectedTerm, termPager.last()));
     bindCheckAll(document.getElementById("termCheckAll"), selectedTerm, () => termPager.last(), () => termPager.paint());
     document.getElementById("termBody").addEventListener("dblclick", (e) => {
       if (e.target.closest("input[type=checkbox]")) return;
@@ -3115,14 +2961,10 @@
       termPager.paint();
       openTermEditDialog(row);
     });
-    bindRowSelect(document.getElementById("efBody"), selectedEf, () => efPager.paint());
+    bindRowSelect(document.getElementById("efBody"), selectedEf, () => syncCheckAll(document.getElementById("efCheckAll"), selectedEf, selectedElevatorId ? efPager.last() : []));
     bindCheckAll(document.getElementById("efCheckAll"), selectedEf, () => efPager.last(), () => efPager.paint());
-    document.getElementById("gfBody").addEventListener("click", (e) => {
-      const tr = e.target.closest("tr[data-id]");
-      if (!tr) return;
-      groupFloorSelected = groupFloorSelected === tr.dataset.id ? "" : tr.dataset.id;
-      gfPager.paint();
-    });
+    bindRowSelect(document.getElementById("gfBody"), selectedGf, () => syncCheckAll(document.getElementById("gfCheckAll"), selectedGf, selectedGroupId ? gfPager.last() : []));
+    bindCheckAll(document.getElementById("gfCheckAll"), selectedGf, () => (selectedGroupId ? gfPager.last() : []), () => gfPager.paint());
 
     document.getElementById("ctlSearch").addEventListener("click", () => { selectedCtl.clear(); ctlPager.reset(); });
     document.getElementById("ctlReset").addEventListener("click", () => {
@@ -3355,24 +3197,6 @@
       document.getElementById("ctlAddMask").classList.add("show");
     }
     document.getElementById("ctlAdd").addEventListener("click", () => openCtlAddDialog());
-    document.getElementById("ctlPickAdd").addEventListener("click", () => {
-      if (!controllerPool.length) { toast("暂无可选设备"); return; }
-      openPicker({
-        title: "选择设备新增",
-        columns: [
-          { key: "name", label: "设备名称" },
-          { key: "code", label: "编号" },
-          { key: "sn", label: "设备序列号" },
-          { key: "com", label: "串口号" }
-        ],
-        rows: controllerPool,
-        onOk(picked) {
-          if (!picked.length) return "请选择设备";
-          if (picked.length > 1) return "新增设备信息仅支持选择一台设备";
-          openCtlAddDialog(picked[0]);
-        }
-      });
-    });
     document.getElementById("ctlAddTabs").addEventListener("click", (e) => {
       const tab = e.target.closest("[data-tab]");
       if (tab) switchCtlAddTab(tab.dataset.tab);
@@ -4127,29 +3951,6 @@
       termPager.reset();
       toast("保存成功");
     });
-    document.getElementById("termPickAdd").addEventListener("click", () => {
-      if (!terminalPool.length) { toast("暂无可选设备"); return; }
-      openPicker({
-        title: "选择设备新增",
-        columns: [
-          { key: "name", label: "设备名称" },
-          { key: "code", label: "编号" },
-          { key: "ip", label: "设备IP" },
-          { key: "group", label: "电梯组" }
-        ],
-        rows: terminalPool,
-        onOk(picked) {
-          if (!picked.length) return "请选择设备";
-          picked.forEach((item) => {
-            TERMINALS.unshift({ id: nid(), online: "在线", status: "使用", sw: "", hw: "", mac: "", type: "电梯呼梯屏终端365(MQTT)", name: item.name, code: item.code, group: item.group, floor: item.floor, ip: item.ip, sn: item.sn });
-          });
-          terminalPool = terminalPool.filter((item) => !picked.some((row) => row.poolId === item.poolId));
-          selectedTerm.clear();
-          termPager.reset();
-          toast("新增成功");
-        }
-      });
-    });
     let termDeviceRow = null;
     function switchTermDeviceTab(tab) {
       document.querySelectorAll("#termDeviceTabs .modal-tab").forEach((el) => el.classList.toggle("active", el.dataset.tab === tab));
@@ -4524,7 +4325,7 @@
         closeGroupMenus();
         if (selectedGroupId !== id) {
           selectedGroupId = id;
-          groupFloorSelected = "";
+          selectedGf.clear();
           renderGroupTree();
           gfPager.reset();
         }
@@ -4538,7 +4339,7 @@
       if (groupRow) {
         closeGroupMenus();
         selectedGroupId = groupRow.dataset.group;
-        groupFloorSelected = "";
+        selectedGf.clear();
         renderGroupTree();
         gfPager.reset();
         return;
@@ -4551,33 +4352,12 @@
       renderGroupTree();
     });
     document.getElementById("groupSearch").addEventListener("input", renderGroupTree);
-    document.getElementById("groupAdd").addEventListener("click", () => {
-      openForm({
-        title: "电梯组 - 新增",
-        width: "720px",
-        fields: groupFormFields(null),
-        onOk(data) {
-          const id = nid();
-          const group = { id };
-          const error = saveGroupFields(group, data, true);
-          if (error) return error;
-          GROUPS.push(group);
-          expandedBuildings.add(data.buildingId);
-          expandedLiftGroups.add(id);
-          selectedGroupId = id;
-          groupFloorSelected = "";
-          renderGroupTree();
-          gfPager.reset();
-          toast("新增成功");
-        }
-      });
-    });
-    document.getElementById("gfSearch").addEventListener("click", () => { groupFloorSelected = ""; gfPager.reset(); });
+    document.getElementById("gfSearch").addEventListener("click", () => { selectedGf.clear(); gfPager.reset(); });
     document.getElementById("gfReset").addEventListener("click", () => {
       document.getElementById("gfUse").checked = false;
       document.getElementById("gfStop").checked = false;
       document.getElementById("gfKeyword").value = "";
-      groupFloorSelected = "";
+      selectedGf.clear();
       gfPager.reset();
     });
     document.getElementById("gfKeyword").addEventListener("keydown", (e) => { if (e.key === "Enter") document.getElementById("gfSearch").click(); });
@@ -4731,38 +4511,53 @@
     document.getElementById("gfBatch").addEventListener("click", () => {
       const group = currentGroup();
       if (!group) return;
-      openForm({
-        title: "批量新增楼层",
-        fields: [
-          { key: "start", label: "起始楼层号", type: "number", required: true, value: "1" },
-          { key: "end", label: "结束楼层号", type: "number", required: true, value: "5" },
-          { key: "prefix", label: "名称前缀", required: true, value: "楼层" },
-          { key: "publicFloor", label: "公共楼层", type: "select", required: true, value: "否", options: ["是", "否"] },
-          { key: "door", label: "开门方向", type: "select", placeholder: "请选择", options: DOOR_OPTIONS }
-        ],
-        onOk(data) {
-          const error = rangeError(data.start, data.end);
-          if (error) return error;
-          const start = Number(data.start);
-          const end = Number(data.end);
-          const names = [];
-          for (let n = start; n <= end; n++) {
-            const name = data.prefix + n;
-            names.push(name);
-            group.floors.push({ id: nid(), name, code: String(Math.abs(n)).padStart(2, "0"), floorNo: String(n), status: "使用", publicFloor: data.publicFloor, door: data.door });
-          }
-          gfPager.go(9999);
-          toast(`已新增 ${end - start + 1} 条楼层`);
-          openDispatchResult({
-            group,
-            action: "新增",
-            floorNames: names,
-            audit: {
-              type: "增加",
-              func: "电梯组停靠楼层批量增加",
-              desc: (device) => `${bracketText(group.name)}批量新增${bracketText(names.join("、"))}，${deviceResultTail(device)}`
-            }
-          });
+      document.getElementById("gfBatchGroupName").textContent = group.name;
+      document.getElementById("gfBatchStart").value = "";
+      document.getElementById("gfBatchCount").value = "";
+      document.getElementById("gfBatchPrefix").value = "";
+      document.getElementById("gfBatchOffset").value = "";
+      document.getElementById("gfBatchSuffix").value = "";
+      document.getElementById("gfBatchDoor").value = "";
+      document.getElementById("gfBatchRemark").value = "";
+      document.getElementById("gfBatchMask").classList.add("show");
+    });
+    document.getElementById("gfBatchSave").addEventListener("click", () => {
+      const group = currentGroup();
+      if (!group) return;
+      const startRaw = document.getElementById("gfBatchStart").value.trim();
+      const countRaw = document.getElementById("gfBatchCount").value.trim();
+      const prefix = document.getElementById("gfBatchPrefix").value;
+      const offsetRaw = document.getElementById("gfBatchOffset").value.trim();
+      const suffix = document.getElementById("gfBatchSuffix").value;
+      const door = document.getElementById("gfBatchDoor").value;
+      const remark = document.getElementById("gfBatchRemark").value.trim();
+      if (startRaw === "") { toast("请填写起始楼层号"); return; }
+      if (countRaw === "") { toast("请填写新增楼层数"); return; }
+      const start = Number(startRaw);
+      const count = Number(countRaw);
+      const offset = offsetRaw === "" ? 0 : Number(offsetRaw);
+      if (!Number.isInteger(start)) { toast("起始楼层号必须为整数"); return; }
+      if (!Number.isInteger(count) || count < 1 || count > 100) { toast("新增楼层数需为 1-100 的整数"); return; }
+      if (!Number.isInteger(offset)) { toast("偏移量必须为整数"); return; }
+      if (!door) { toast("请选择开门方向"); return; }
+      const names = [];
+      for (let i = 0; i < count; i++) {
+        const n = start + i;
+        const name = `${prefix}${n + offset}${suffix}`;
+        names.push(name);
+        group.floors.push({ id: nid(), name, code: String(Math.abs(n)).padStart(2, "0"), floorNo: String(n), status: "使用", publicFloor: "否", door, remark });
+      }
+      document.getElementById("gfBatchMask").classList.remove("show");
+      gfPager.go(9999);
+      toast(`已新增 ${count} 条楼层`);
+      openDispatchResult({
+        group,
+        action: "新增",
+        floorNames: names,
+        audit: {
+          type: "增加",
+          func: "电梯组停靠楼层批量增加",
+          desc: (device) => `${bracketText(group.name)}批量新增${bracketText(names.join("、"))}，${deviceResultTail(device)}`
         }
       });
     });
@@ -4793,8 +4588,8 @@
     document.getElementById("gfEdit").addEventListener("click", () => {
       const group = currentGroup();
       if (!group) return;
-      const row = group.floors.find((item) => item.id === groupFloorSelected);
-      if (!row) { toast("请先选择一条楼层记录"); return; }
+      const row = requireOne(selectedGf, group.floors);
+      if (!row) return;
       openForm({
         title: "停靠楼层 - 编辑",
         fields: floorFields(row, false),
@@ -4819,22 +4614,23 @@
     document.getElementById("gfDelete").addEventListener("click", () => {
       const group = currentGroup();
       if (!group) return;
-      const row = group.floors.find((item) => item.id === groupFloorSelected);
-      if (!row) { toast("请先选择一条楼层记录"); return; }
-      openConfirm(`确定删除楼层「${row.name}」？`, () => {
-        const floorName = row.name;
-        group.floors = group.floors.filter((item) => item.id !== row.id);
-        groupFloorSelected = "";
+      const targets = group.floors.filter((item) => selectedGf.has(String(item.id)));
+      if (!targets.length) { toast("请先勾选楼层记录"); return; }
+      const tip = targets.length === 1 ? `确定删除楼层「${targets[0].name}」？` : `确定删除选中的 ${targets.length} 条楼层记录？`;
+      openConfirm(tip, () => {
+        const floorNames = targets.map((item) => item.name);
+        group.floors = group.floors.filter((item) => !selectedGf.has(String(item.id)));
+        selectedGf.clear();
         gfPager.paint();
         toast("删除成功");
         openDispatchResult({
           group,
           action: "删除",
-          floorNames: [floorName],
+          floorNames,
           audit: {
             type: "删除",
             func: "电梯组停靠楼层删除",
-            desc: (device) => `${bracketText(group.name)}删除${bracketText(floorName)}，${deviceResultTail(device)}`
+            desc: (device) => `${bracketText(group.name)}删除${bracketText(floorNames.join("、"))}，${deviceResultTail(device)}`
           }
         });
       });
@@ -4949,30 +4745,6 @@
       }
     });
     document.getElementById("elevSearch").addEventListener("input", renderElevatorTree);
-    document.getElementById("elevAdd").addEventListener("click", () => {
-      openForm({
-        title: "新增电梯",
-        fields: [
-          { key: "groupId", label: "所属梯组", type: "select", required: true, placeholder: "请选择梯组", options: GROUPS.map((group) => ({ value: group.id, label: groupLabel(group) })) },
-          { key: "name", label: "电梯名称", required: true },
-          { key: "code", label: "编号", required: true }
-        ],
-        onOk(data) {
-          if (ELEVATORS.some((item) => item.groupId === data.groupId && item.name === data.name)) return "该梯组下已存在同名电梯";
-          if (ELEVATORS.some((item) => item.code === data.code)) return "编号已存在";
-          const id = nid();
-          ELEVATORS.push({ id, groupId: data.groupId, name: data.name, code: data.code, floors: [] });
-          const group = groupById(data.groupId);
-          expandedLiftBuildings.add(group.buildingId);
-          expandedLiftGroups.add(group.id);
-          selectedElevatorId = id;
-          selectedEf.clear();
-          renderElevatorTree();
-          efPager.reset();
-          toast("新增成功");
-        }
-      });
-    });
     document.getElementById("efSearch").addEventListener("click", () => { selectedEf.clear(); efPager.reset(); });
     document.getElementById("efReset").addEventListener("click", () => {
       document.getElementById("efUse").checked = false;
@@ -4982,45 +4754,6 @@
       efPager.reset();
     });
     document.getElementById("efKeyword").addEventListener("keydown", (e) => { if (e.key === "Enter") document.getElementById("efSearch").click(); });
-    document.getElementById("efBatch").addEventListener("click", () => {
-      const elevator = currentElevator();
-      if (!elevator) return;
-      openForm({
-        title: "批量新增楼层",
-        fields: [
-          { key: "start", label: "起始楼层号", type: "number", required: true, value: "1" },
-          { key: "end", label: "结束楼层号", type: "number", required: true, value: "8" },
-          { key: "prefix", label: "名称前缀", required: true, value: "楼层" },
-          { key: "door", label: "开门方向", type: "select", placeholder: "请选择", options: DOOR_OPTIONS }
-        ],
-        onOk(data) {
-          const error = rangeError(data.start, data.end);
-          if (error) return error;
-          const start = Number(data.start);
-          const end = Number(data.end);
-          for (let n = start; n <= end; n++) {
-            elevator.floors.push({ id: nid(), name: data.prefix + n, code: "", floorNo: String(n), status: "使用", door: data.door });
-          }
-          efPager.go(9999);
-          toast(`已新增 ${end - start + 1} 条楼层`);
-        }
-      });
-    });
-    document.getElementById("efAdd").addEventListener("click", () => {
-      const elevator = currentElevator();
-      if (!elevator) return;
-      openForm({
-        title: "新增楼层",
-        fields: floorFields(null, true),
-        onOk(data) {
-          const row = { id: nid() };
-          applyFloor(row, data, true);
-          elevator.floors.push(row);
-          efPager.go(9999);
-          toast("新增成功");
-        }
-      });
-    });
     document.getElementById("efEdit").addEventListener("click", () => {
       const elevator = currentElevator();
       if (!elevator) return;
@@ -5034,32 +4767,6 @@
           efPager.paint();
           toast("保存成功");
         }
-      });
-    });
-    document.getElementById("efDelete").addEventListener("click", () => {
-      const elevator = currentElevator();
-      if (!elevator) return;
-      if (selectedEf.size === 0) { toast("请先勾选楼层记录"); return; }
-      const removed = elevator.floors.filter((item) => selectedEf.has(String(item.id)));
-      openConfirm(`确定删除选中的 ${selectedEf.size} 条楼层？`, () => {
-        elevator.floors = elevator.floors.filter((item) => !selectedEf.has(String(item.id)));
-        selectedEf.clear();
-        efPager.paint();
-        toast("删除成功");
-        const floorNames = removed.map((item) => item.name);
-        openDispatchResult({
-          elevator,
-          subject: elevator.name,
-          action: "删除",
-          floorNames,
-          mode: "controller",
-          devices: collectElevatorDispatchDevices(elevator),
-          audit: {
-            type: "删除",
-            func: "电梯楼层删除",
-            desc: (device) => `删除${bracketText(elevator.name)}的${bracketText(floorNames.join("、"))}，${deviceResultTail(device)}`
-          }
-        });
       });
     });
     const REQ_DOCS = {
@@ -5258,183 +4965,12 @@
       }
     });
 
-    const PD_POINT_OPTIONS = ["A栋1层", "A栋2层", "A栋3层", "A栋4层", "A栋5层", "B栋-8梯2层-前门", "B栋-8梯3层-前门"];
-    const PD_FLOOR_OPTIONS = ["1层", "2层", "3层", "4层", "5层", "14层"];
-    const PD_ROWS = Array.from({ length: 48 }, (_, i) => {
-      const floorNo = (i % 5) + 1;
-      const ok = i % 7 !== 0;
-      const waiting = i % 11 === 0;
-      const downloadStatus = waiting ? "下载中" : (ok ? "成功" : "失败");
-      const personType = i % 4 === 0 ? "访客" : (i % 3 === 0 ? "外部人员" : "内部人员");
-      const dept = personType === "访客" ? "" : (i % 2 === 0 ? "行政部" : "工程部");
-      const name = personType === "访客" ? "小达" : (i % 2 === 0 ? "张实秀" : "陈利伟");
-      const code = personType === "访客" ? ("tourist_" + (5035676 + i)) : ("P" + String(10001 + i));
-      const doneAt = ok || waiting ? `2026-11-23 ${String(16 + (i % 3)).padStart(2, "0")}:${String(40 + (i % 20)).padStart(2, "0")}:${String(10 + (i % 50)).padStart(2, "0")}` : "";
-      return {
-        id: "pd-" + (i + 1),
-        type: "楼点",
-        name: "A栋" + floorNo + "层",
-        elevator: "A梯",
-        timeGroup: i % 2 === 0 ? "低(low)" : "全天通行",
-        personName: name,
-        personCode: code,
-        dept,
-        personType,
-        deviceName: i % 2 === 0 ? "14楼呼梯控制器B" : "A梯控制器",
-        downloadStatus,
-        downloadTime: doneAt,
-        successTotal: downloadStatus === "成功" ? "1/1" : (downloadStatus === "失败" ? "0/1" : "0/1"),
-        floorCount: 1,
-        permStart: "2025-01-01 00:00:00",
-        permExpire: "2099-12-31 23:59:59",
-        permStatus: downloadStatus === "成功" ? "有权限" : "无权限",
-        detail: {
-          controller: i % 2 === 0 ? "14楼呼梯控制器B" : "A梯控制器",
-          card: "卡号 " + (100000 + i),
-          remark: downloadStatus === "失败" ? "设备离线，下发失败" : "权限已同步至控制器"
-        }
-      };
-    });
-    let pdFiltered = PD_ROWS.slice();
-    const pdExpanded = new Set();
-    const pdQuery = {
-      point: "",
-      floor: ""
-    };
-    function pdStatusClass(status) {
-      if (status === "成功") return "pd-status-ok";
-      if (status === "失败") return "pd-status-fail";
-      if (status === "下载中") return "pd-status-wait";
-      return "";
-    }
-    function renderPdBody(slice) {
-      const body = document.getElementById("pdBody");
-      if (!slice.length) {
-        body.innerHTML = emptyRow(16);
-        return;
-      }
-      body.innerHTML = slice.map((row) => {
-        const open = pdExpanded.has(row.id);
-        return `<tr data-id="${esc(row.id)}">
-          <td><button class="expand-btn" type="button" data-pd-expand="${esc(row.id)}">${open ? "−" : "+"}</button></td>
-          <td>${esc(row.type)}</td>
-          <td title="${esc(row.name)}">${esc(row.name)}</td>
-          <td>${esc(row.elevator)}</td>
-          <td>${esc(row.timeGroup)}</td>
-          <td>${esc(row.personName)}</td>
-          <td title="${esc(row.personCode)}">${esc(row.personCode)}</td>
-          <td>${esc(row.dept || "")}</td>
-          <td>${esc(row.personType)}</td>
-          <td title="${esc(row.deviceName)}">${esc(row.deviceName)}</td>
-          <td class="${pdStatusClass(row.downloadStatus)}">${esc(row.downloadStatus)}</td>
-          <td>${esc(row.downloadTime || "-")}</td>
-          <td>${esc(row.successTotal)}</td>
-          <td>${esc(row.floorCount)}</td>
-          <td>${esc(row.permStart)}</td>
-          <td>${esc(row.permExpire)}</td>
-        </tr>
-        ${open ? `<tr class="pd-detail-row" data-detail-for="${esc(row.id)}">
-          <td colspan="16">
-            <div class="pd-detail-grid">
-              <div><span class="k">控制器</span>${esc(row.detail.controller)}</div>
-              <div><span class="k">凭证</span>${esc(row.detail.card)}</div>
-              <div><span class="k">备注</span>${esc(row.detail.remark)}</div>
-            </div>
-          </td>
-        </tr>` : ""}`;
-      }).join("");
-    }
-    function pdCollectFilter() {
-      const statusRadio = document.querySelector('input[name="pdPermStatus"]:checked');
-      return {
-        start: document.getElementById("pdStart").value,
-        end: document.getElementById("pdEnd").value,
-        permStatus: statusRadio ? statusRadio.value : "",
-        downloadStatus: document.getElementById("pdDownloadStatus").value,
-        dept: document.getElementById("pdDept").value,
-        person: document.getElementById("pdPerson").value.trim().toLowerCase(),
-        expireStart: document.getElementById("pdExpireStart").value,
-        expireEnd: document.getElementById("pdExpireEnd").value,
-        point: pdQuery.point,
-        floor: pdQuery.floor,
-        personType: document.getElementById("pdPersonType").value
-      };
-    }
-    function pdApplyFilter() {
-      const f = pdCollectFilter();
-      pdFiltered = PD_ROWS.filter((row) => {
-        if (f.permStatus && row.permStatus !== f.permStatus) return false;
-        if (f.downloadStatus && row.downloadStatus !== f.downloadStatus) return false;
-        if (f.dept && row.dept !== f.dept) return false;
-        if (f.personType && row.personType !== f.personType) return false;
-        if (f.point && row.name !== f.point) return false;
-        if (f.floor && !row.name.includes(f.floor.replace("层", ""))) return false;
-        if (f.person) {
-          const hit = row.personName.toLowerCase().includes(f.person) || row.personCode.toLowerCase().includes(f.person);
-          if (!hit) return false;
-        }
-        return true;
-      });
-      pdExpanded.clear();
-      pdPager.reset();
-    }
-    function pdResetFilter() {
-      document.getElementById("pdStart").value = "";
-      document.getElementById("pdEnd").value = "";
-      document.getElementById("pdExpireStart").value = "";
-      document.getElementById("pdExpireEnd").value = "";
-      document.getElementById("pdDownloadStatus").value = "";
-      document.getElementById("pdDept").value = "";
-      document.getElementById("pdPerson").value = "";
-      document.getElementById("pdPersonType").value = "";
-      document.getElementById("pdPoint").value = "";
-      document.getElementById("pdFloor").value = "";
-      pdQuery.point = "";
-      pdQuery.floor = "";
-      const first = document.querySelector('input[name="pdPermStatus"][value=""]');
-      if (first) first.checked = true;
-      pdFiltered = PD_ROWS.slice();
-      pdExpanded.clear();
-      pdPager.reset();
-    }
-    const pdPager = createPager(document.getElementById("pdPager"), () => pdFiltered);
-    pdPager.setRenderer(renderPdBody);
-    document.getElementById("pdSearch").addEventListener("click", () => {
-      pdApplyFilter();
-      toast("查询完成");
-    });
-    document.getElementById("pdReset").addEventListener("click", () => {
-      pdResetFilter();
-      toast("已重置");
-    });
-    document.getElementById("pdBody").addEventListener("click", (e) => {
-      const btn = e.target.closest("[data-pd-expand]");
-      if (!btn) return;
-      const id = btn.dataset.pdExpand;
-      if (pdExpanded.has(id)) pdExpanded.delete(id);
-      else pdExpanded.add(id);
-      renderPdBody(pdPager.last());
-    });
-    document.getElementById("pdPoint").addEventListener("click", () => {
-      const current = pdQuery.point;
-      const next = PD_POINT_OPTIONS[(PD_POINT_OPTIONS.indexOf(current) + 1) % PD_POINT_OPTIONS.length];
-      pdQuery.point = next;
-      document.getElementById("pdPoint").value = next;
-    });
-    document.getElementById("pdFloor").addEventListener("click", () => {
-      const current = pdQuery.floor;
-      const next = PD_FLOOR_OPTIONS[(PD_FLOOR_OPTIONS.indexOf(current) + 1) % PD_FLOOR_OPTIONS.length];
-      pdQuery.floor = next;
-      document.getElementById("pdFloor").value = next;
-    });
-
     mountReqPanels();
     switchPage("controller");
     ctlPager.paint();
     termPager.paint();
     gfPager.paint();
     efPager.paint();
-    pdPager.paint();
     renderGroupTree();
     renderElevatorTree();
   </script></body></html>
